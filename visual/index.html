@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контрольная № 3 · Хэширование</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/visual/style.css">
+    <script type="module" src="/visual/main.js"></script>
+</head>
+<body>
+<header>
+    <div class="wrap top">
+        <span class="brand">Контрольная № 3</span>
+        <nav class="tabs" aria-label="Задания">
+            <button type="button" class="active" data-page="task1" aria-controls="task1" aria-pressed="true">1. Разрешение коллизий</button>
+            <button type="button" data-page="task2" aria-controls="task2" aria-pressed="false">2. Сравнение хэш-функций</button>
+        </nav>
+    </div>
+</header>
+<main class="wrap">
+    <section id="task1" aria-labelledby="task1-title">
+        <div class="intro">
+            <h1 id="task1-title">Хэширование умножением</h1>
+            <p class="formula">h(k) = ⌊m · {k · a}⌋, где {x} — дробная часть x</p>
+        </div>
+
+        <form id="settings" class="card settings">
+            <label>Ячеек m<input id="m" type="number" min="1" max="2048" value="11" required></label>
+            <label>Ключей n<input id="n" type="number" min="1" max="10000" value="7" required></label>
+            <label>Набор ключей
+                <select id="distribution"></select>
+            </label>
+            <button type="submit" class="primary">Провести эксперимент</button>
+        </form>
+
+        <section class="card section" aria-labelledby="table-title">
+            <h2 id="table-title">Разрешение коллизий</h2>
+            <div class="table-controls">
+                <label>Метод<select id="method"></select></label>
+                <label>Константа a
+                    <select id="constant">
+                        <option value="knuth">Константа Кнута</option>
+                        <option value="best" disabled>Подобранная константа</option>
+                    </select>
+                </label>
+                <label>Номер вставки<input id="insertion" type="number" min="1" max="7" value="7" required></label>
+            </div>
+            <p id="trace" class="note" aria-live="polite"></p>
+            <div class="diagram" id="diagram"></div>
+            <p id="table-summary" class="note"></p>
+        </section>
+
+        <section class="card section" aria-labelledby="opt-title">
+            <h2 id="opt-title">Подбор константы</h2>
+            <p class="note" id="sweep"></p>
+            <p class="note" id="status" role="status"></p>
+            <div id="experiment" class="experiment" hidden>
+                <div>
+                    <div class="scroll">
+                        <table>
+                            <thead><tr><th scope="col">Константа</th><th scope="col">a</th><th scope="col">Макс. длина цепочки</th></tr></thead>
+                            <tbody id="opt-results"></tbody>
+                        </table>
+                    </div>
+                    <p class="note" id="opt-summary"></p>
+                </div>
+                <div id="optplot" class="plot"></div>
+            </div>
+        </section>
+
+        <section id="chain-histogram-section" class="card section" aria-labelledby="chain-histogram-title" hidden>
+            <h2 id="chain-histogram-title">Распределение длин цепочек</h2>
+            <p class="note">По горизонтали показана длина цепочки. Нулю соответствуют пустые ячейки. Обе константы проверены на одном наборе ключей.</p>
+            <div id="chain-histogram" class="plot chain-histogram"></div>
+        </section>
+
+        <section class="card section" aria-labelledby="insertion-cost-title">
+            <h2 id="insertion-cost-title">Стоимость вставки от заполнения таблицы</h2>
+            <p id="insertion-sample" class="note"></p>
+            <div class="comparison">
+                <div id="insertion-probes" class="plot"></div>
+                <div id="insertion-comparisons" class="plot"></div>
+            </div>
+        </section>
+    </section>
+
+    <section id="task2" aria-labelledby="task2-title" hidden>
+        <div class="intro">
+            <h1 id="task2-title">Сравнение хэш-функций</h1>
+            <p id="comparison-sample" class="note"></p>
+        </div>
+        <div class="comparison">
+            <section class="card" aria-labelledby="quality-title">
+                <h2 id="quality-title">Коэффициент качества Q</h2>
+                <p class="formula">
+                    <math aria-label="Q равно сумме bᵢ(bᵢ плюс 1), делённой на 2, от i равного 0 до m минус 1, делённой на n/(2m) умножить на (n плюс 2m минус 1)">
+                        <mi>Q</mi><mo>=</mo>
+                        <mfrac>
+                            <mrow>
+                                <munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></munderover>
+                                <mfrac><mrow><msub><mi>b</mi><mi>i</mi></msub><mo>(</mo><msub><mi>b</mi><mi>i</mi></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></mfrac>
+                            </mrow>
+                            <mrow><mfrac><mi>n</mi><mrow><mn>2</mn><mi>m</mi></mrow></mfrac><mo>(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mi>m</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow>
+                        </mfrac>
+                    </math>
+                </p>
+                <p class="note">Здесь bᵢ — число ключей с индексом i. Для всех функций индекс равен ⌊m · H(k) / 2³²⌋. Диапазон из слайда 28 составляет 0,95–1,05.</p>
+                <div class="scroll">
+                    <table>
+                        <thead><tr><th scope="col">Хэш-функция</th><th scope="col">Q</th><th scope="col">В диапазоне</th></tr></thead>
+                        <tbody id="quality"></tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="card" aria-labelledby="avalanche-title">
+                <h2 id="avalanche-title">Лавинный коэффициент</h2>
+                <p class="note">Для каждого ключа по очереди инвертируем один из 32 битов и измеряем долю изменившихся битов полного 32-битного хэша. На графике показано среднее по всем инверсиям.</p>
+                <div id="avalanche" class="bars" aria-label="Средняя доля изменившихся битов"></div>
+                <p class="note reference">Ориентир лавинного эффекта — 50%.</p>
+            </section>
+        </div>
+        <section class="card section" aria-labelledby="sac-title">
+            <h2 id="sac-title">Тепловые карты SAC</h2>
+            <p class="note">Каждая ячейка показывает долю ключей, у которых сменился выходной бит из столбца при инверсии входного бита из строки. Ориентир для каждой ячейки — 50%.</p>
+            <div id="sac-maps" class="sac-maps"></div>
+        </section>
+    </section>
+    <footer class="links" aria-label="Материалы работы">
+        <a href="/visual/lab.html">Расширенная демонстрация</a>
+        <a href="/results/report.html">Отчёт и графики</a>
+        <a href="/results/report.pdf">PDF</a>
+    </footer>
+</main>
+</body>
+</html>

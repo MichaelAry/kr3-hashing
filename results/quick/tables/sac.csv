@@ -1,0 +1,4097 @@
+name,i,j,p
+"Knuth",0,0,1
+"Knuth",0,1,0
+"Knuth",0,2,0
+"Knuth",0,3,1
+"Knuth",0,4,0.5
+"Knuth",0,5,0.252
+"Knuth",0,6,0.874
+"Knuth",0,7,0.561
+"Knuth",0,8,0.279
+"Knuth",0,9,0.862
+"Knuth",0,10,0.433
+"Knuth",0,11,0.772
+"Knuth",0,12,0.384
+"Knuth",0,13,0.194
+"Knuth",0,14,0.102
+"Knuth",0,15,0.952
+"Knuth",0,16,0.529
+"Knuth",0,17,0.256
+"Knuth",0,18,0.117
+"Knuth",0,19,0.946
+"Knuth",0,20,0.518
+"Knuth",0,21,0.236
+"Knuth",0,22,0.885
+"Knuth",0,23,0.437
+"Knuth",0,24,0.219
+"Knuth",0,25,0.887
+"Knuth",0,26,0.456
+"Knuth",0,27,0.23
+"Knuth",0,28,0.123
+"Knuth",0,29,0.941
+"Knuth",0,30,0.501
+"Knuth",0,31,0.762
+"Knuth",1,0,0
+"Knuth",1,1,1
+"Knuth",1,2,0
+"Knuth",1,3,0
+"Knuth",1,4,1
+"Knuth",1,5,0.498
+"Knuth",1,6,0.248
+"Knuth",1,7,0.874
+"Knuth",1,8,0.569
+"Knuth",1,9,0.283
+"Knuth",1,10,0.859
+"Knuth",1,11,0.408
+"Knuth",1,12,0.804
+"Knuth",1,13,0.395
+"Knuth",1,14,0.207
+"Knuth",1,15,0.108
+"Knuth",1,16,0.949
+"Knuth",1,17,0.527
+"Knuth",1,18,0.255
+"Knuth",1,19,0.124
+"Knuth",1,20,0.932
+"Knuth",1,21,0.557
+"Knuth",1,22,0.264
+"Knuth",1,23,0.867
+"Knuth",1,24,0.44
+"Knuth",1,25,0.227
+"Knuth",1,26,0.893
+"Knuth",1,27,0.454
+"Knuth",1,28,0.24
+"Knuth",1,29,0.117
+"Knuth",1,30,0.937
+"Knuth",1,31,0.458
+"Knuth",2,0,0
+"Knuth",2,1,0
+"Knuth",2,2,1
+"Knuth",2,3,0
+"Knuth",2,4,0
+"Knuth",2,5,1
+"Knuth",2,6,0.502
+"Knuth",2,7,0.252
+"Knuth",2,8,0.874
+"Knuth",2,9,0.562
+"Knuth",2,10,0.282
+"Knuth",2,11,0.853
+"Knuth",2,12,0.407
+"Knuth",2,13,0.794
+"Knuth",2,14,0.418
+"Knuth",2,15,0.226
+"Knuth",2,16,0.118
+"Knuth",2,17,0.945
+"Knuth",2,18,0.549
+"Knuth",2,19,0.263
+"Knuth",2,20,0.146
+"Knuth",2,21,0.928
+"Knuth",2,22,0.507
+"Knuth",2,23,0.268
+"Knuth",2,24,0.864
+"Knuth",2,25,0.431
+"Knuth",2,26,0.204
+"Knuth",2,27,0.892
+"Knuth",2,28,0.44
+"Knuth",2,29,0.203
+"Knuth",2,30,0.103
+"Knuth",2,31,0.949
+"Knuth",3,0,0
+"Knuth",3,1,0
+"Knuth",3,2,0
+"Knuth",3,3,1
+"Knuth",3,4,0.5
+"Knuth",3,5,0.252
+"Knuth",3,6,0.875
+"Knuth",3,7,0.438
+"Knuth",3,8,0.219
+"Knuth",3,9,0.89
+"Knuth",3,10,0.556
+"Knuth",3,11,0.261
+"Knuth",3,12,0.875
+"Knuth",3,13,0.434
+"Knuth",3,14,0.779
+"Knuth",3,15,0.397
+"Knuth",3,16,0.198
+"Knuth",3,17,0.094
+"Knuth",3,18,0.95
+"Knuth",3,19,0.511
+"Knuth",3,20,0.263
+"Knuth",3,21,0.112
+"Knuth",3,22,0.95
+"Knuth",3,23,0.529
+"Knuth",3,24,0.27
+"Knuth",3,25,0.855
+"Knuth",3,26,0.416
+"Knuth",3,27,0.216
+"Knuth",3,28,0.88
+"Knuth",3,29,0.428
+"Knuth",3,30,0.212
+"Knuth",3,31,0.094
+"Knuth",4,0,0
+"Knuth",4,1,0
+"Knuth",4,2,0
+"Knuth",4,3,0
+"Knuth",4,4,1
+"Knuth",4,5,0.502
+"Knuth",4,6,0.25
+"Knuth",4,7,0.874
+"Knuth",4,8,0.435
+"Knuth",4,9,0.218
+"Knuth",4,10,0.892
+"Knuth",4,11,0.555
+"Knuth",4,12,0.279
+"Knuth",4,13,0.859
+"Knuth",4,14,0.422
+"Knuth",4,15,0.783
+"Knuth",4,16,0.381
+"Knuth",4,17,0.187
+"Knuth",4,18,0.094
+"Knuth",4,19,0.954
+"Knuth",4,20,0.514
+"Knuth",4,21,0.245
+"Knuth",4,22,0.124
+"Knuth",4,23,0.931
+"Knuth",4,24,0.549
+"Knuth",4,25,0.271
+"Knuth",4,26,0.866
+"Knuth",4,27,0.44
+"Knuth",4,28,0.236
+"Knuth",4,29,0.885
+"Knuth",4,30,0.447
+"Knuth",4,31,0.218
+"Knuth",5,0,0
+"Knuth",5,1,0
+"Knuth",5,2,0
+"Knuth",5,3,0
+"Knuth",5,4,0
+"Knuth",5,5,1
+"Knuth",5,6,0.5
+"Knuth",5,7,0.253
+"Knuth",5,8,0.873
+"Knuth",5,9,0.44
+"Knuth",5,10,0.218
+"Knuth",5,11,0.884
+"Knuth",5,12,0.558
+"Knuth",5,13,0.302
+"Knuth",5,14,0.847
+"Knuth",5,15,0.425
+"Knuth",5,16,0.782
+"Knuth",5,17,0.381
+"Knuth",5,18,0.187
+"Knuth",5,19,0.086
+"Knuth",5,20,0.949
+"Knuth",5,21,0.5
+"Knuth",5,22,0.248
+"Knuth",5,23,0.122
+"Knuth",5,24,0.938
+"Knuth",5,25,0.523
+"Knuth",5,26,0.238
+"Knuth",5,27,0.873
+"Knuth",5,28,0.41
+"Knuth",5,29,0.191
+"Knuth",5,30,0.898
+"Knuth",5,31,0.454
+"Knuth",6,0,0
+"Knuth",6,1,0
+"Knuth",6,2,0
+"Knuth",6,3,0
+"Knuth",6,4,0
+"Knuth",6,5,0
+"Knuth",6,6,1
+"Knuth",6,7,0.436
+"Knuth",6,8,0.219
+"Knuth",6,9,0.89
+"Knuth",6,10,0.443
+"Knuth",6,11,0.232
+"Knuth",6,12,0.876
+"Knuth",6,13,0.555
+"Knuth",6,14,0.282
+"Knuth",6,15,0.852
+"Knuth",6,16,0.401
+"Knuth",6,17,0.807
+"Knuth",6,18,0.395
+"Knuth",6,19,0.207
+"Knuth",6,20,0.122
+"Knuth",6,21,0.947
+"Knuth",6,22,0.541
+"Knuth",6,23,0.281
+"Knuth",6,24,0.144
+"Knuth",6,25,0.93
+"Knuth",6,26,0.563
+"Knuth",6,27,0.28
+"Knuth",6,28,0.853
+"Knuth",6,29,0.445
+"Knuth",6,30,0.218
+"Knuth",6,31,0.894
+"Knuth",7,0,0
+"Knuth",7,1,0
+"Knuth",7,2,0
+"Knuth",7,3,0
+"Knuth",7,4,0
+"Knuth",7,5,0
+"Knuth",7,6,0
+"Knuth",7,7,1
+"Knuth",7,8,0.501
+"Knuth",7,9,0.252
+"Knuth",7,10,0.875
+"Knuth",7,11,0.467
+"Knuth",7,12,0.236
+"Knuth",7,13,0.893
+"Knuth",7,14,0.555
+"Knuth",7,15,0.288
+"Knuth",7,16,0.85
+"Knuth",7,17,0.402
+"Knuth",7,18,0.81
+"Knuth",7,19,0.398
+"Knuth",7,20,0.206
+"Knuth",7,21,0.089
+"Knuth",7,22,0.954
+"Knuth",7,23,0.506
+"Knuth",7,24,0.252
+"Knuth",7,25,0.128
+"Knuth",7,26,0.928
+"Knuth",7,27,0.508
+"Knuth",7,28,0.256
+"Knuth",7,29,0.883
+"Knuth",7,30,0.43
+"Knuth",7,31,0.227
+"Knuth",8,0,0
+"Knuth",8,1,0
+"Knuth",8,2,0
+"Knuth",8,3,0
+"Knuth",8,4,0
+"Knuth",8,5,0
+"Knuth",8,6,0
+"Knuth",8,7,0
+"Knuth",8,8,1
+"Knuth",8,9,0.497
+"Knuth",8,10,0.249
+"Knuth",8,11,0.871
+"Knuth",8,12,0.43
+"Knuth",8,13,0.219
+"Knuth",8,14,0.888
+"Knuth",8,15,0.594
+"Knuth",8,16,0.294
+"Knuth",8,17,0.861
+"Knuth",8,18,0.438
+"Knuth",8,19,0.782
+"Knuth",8,20,0.412
+"Knuth",8,21,0.189
+"Knuth",8,22,0.092
+"Knuth",8,23,0.951
+"Knuth",8,24,0.566
+"Knuth",8,25,0.287
+"Knuth",8,26,0.139
+"Knuth",8,27,0.933
+"Knuth",8,28,0.527
+"Knuth",8,29,0.246
+"Knuth",8,30,0.883
+"Knuth",8,31,0.443
+"Knuth",9,0,0
+"Knuth",9,1,0
+"Knuth",9,2,0
+"Knuth",9,3,0
+"Knuth",9,4,0
+"Knuth",9,5,0
+"Knuth",9,6,0
+"Knuth",9,7,0
+"Knuth",9,8,0
+"Knuth",9,9,1
+"Knuth",9,10,0.494
+"Knuth",9,11,0.247
+"Knuth",9,12,0.884
+"Knuth",9,13,0.428
+"Knuth",9,14,0.225
+"Knuth",9,15,0.883
+"Knuth",9,16,0.57
+"Knuth",9,17,0.291
+"Knuth",9,18,0.86
+"Knuth",9,19,0.433
+"Knuth",9,20,0.778
+"Knuth",9,21,0.392
+"Knuth",9,22,0.185
+"Knuth",9,23,0.094
+"Knuth",9,24,0.95
+"Knuth",9,25,0.531
+"Knuth",9,26,0.264
+"Knuth",9,27,0.14
+"Knuth",9,28,0.929
+"Knuth",9,29,0.558
+"Knuth",9,30,0.285
+"Knuth",9,31,0.869
+"Knuth",10,0,0
+"Knuth",10,1,0
+"Knuth",10,2,0
+"Knuth",10,3,0
+"Knuth",10,4,0
+"Knuth",10,5,0
+"Knuth",10,6,0
+"Knuth",10,7,0
+"Knuth",10,8,0
+"Knuth",10,9,0
+"Knuth",10,10,1
+"Knuth",10,11,0.501
+"Knuth",10,12,0.261
+"Knuth",10,13,0.864
+"Knuth",10,14,0.455
+"Knuth",10,15,0.226
+"Knuth",10,16,0.893
+"Knuth",10,17,0.544
+"Knuth",10,18,0.269
+"Knuth",10,19,0.869
+"Knuth",10,20,0.439
+"Knuth",10,21,0.789
+"Knuth",10,22,0.407
+"Knuth",10,23,0.213
+"Knuth",10,24,0.119
+"Knuth",10,25,0.937
+"Knuth",10,26,0.538
+"Knuth",10,27,0.264
+"Knuth",10,28,0.143
+"Knuth",10,29,0.943
+"Knuth",10,30,0.502
+"Knuth",10,31,0.232
+"Knuth",11,0,0
+"Knuth",11,1,0
+"Knuth",11,2,0
+"Knuth",11,3,0
+"Knuth",11,4,0
+"Knuth",11,5,0
+"Knuth",11,6,0
+"Knuth",11,7,0
+"Knuth",11,8,0
+"Knuth",11,9,0
+"Knuth",11,10,0
+"Knuth",11,11,1
+"Knuth",11,12,0.506
+"Knuth",11,13,0.278
+"Knuth",11,14,0.847
+"Knuth",11,15,0.441
+"Knuth",11,16,0.221
+"Knuth",11,17,0.891
+"Knuth",11,18,0.558
+"Knuth",11,19,0.278
+"Knuth",11,20,0.855
+"Knuth",11,21,0.443
+"Knuth",11,22,0.78
+"Knuth",11,23,0.387
+"Knuth",11,24,0.188
+"Knuth",11,25,0.089
+"Knuth",11,26,0.952
+"Knuth",11,27,0.525
+"Knuth",11,28,0.259
+"Knuth",11,29,0.131
+"Knuth",11,30,0.932
+"Knuth",11,31,0.549
+"Knuth",12,0,0
+"Knuth",12,1,0
+"Knuth",12,2,0
+"Knuth",12,3,0
+"Knuth",12,4,0
+"Knuth",12,5,0
+"Knuth",12,6,0
+"Knuth",12,7,0
+"Knuth",12,8,0
+"Knuth",12,9,0
+"Knuth",12,10,0
+"Knuth",12,11,0
+"Knuth",12,12,1
+"Knuth",12,13,0.503
+"Knuth",12,14,0.273
+"Knuth",12,15,0.861
+"Knuth",12,16,0.46
+"Knuth",12,17,0.222
+"Knuth",12,18,0.877
+"Knuth",12,19,0.575
+"Knuth",12,20,0.288
+"Knuth",12,21,0.863
+"Knuth",12,22,0.427
+"Knuth",12,23,0.781
+"Knuth",12,24,0.4
+"Knuth",12,25,0.191
+"Knuth",12,26,0.095
+"Knuth",12,27,0.959
+"Knuth",12,28,0.498
+"Knuth",12,29,0.243
+"Knuth",12,30,0.127
+"Knuth",12,31,0.932
+"Knuth",13,0,0
+"Knuth",13,1,0
+"Knuth",13,2,0
+"Knuth",13,3,0
+"Knuth",13,4,0
+"Knuth",13,5,0
+"Knuth",13,6,0
+"Knuth",13,7,0
+"Knuth",13,8,0
+"Knuth",13,9,0
+"Knuth",13,10,0
+"Knuth",13,11,0
+"Knuth",13,12,0
+"Knuth",13,13,1
+"Knuth",13,14,0.504
+"Knuth",13,15,0.262
+"Knuth",13,16,0.863
+"Knuth",13,17,0.427
+"Knuth",13,18,0.204
+"Knuth",13,19,0.898
+"Knuth",13,20,0.55
+"Knuth",13,21,0.228
+"Knuth",13,22,0.87
+"Knuth",13,23,0.44
+"Knuth",13,24,0.78
+"Knuth",13,25,0.368
+"Knuth",13,26,0.173
+"Knuth",13,27,0.085
+"Knuth",13,28,0.955
+"Knuth",13,29,0.507
+"Knuth",13,30,0.279
+"Knuth",13,31,0.124
+"Knuth",14,0,0
+"Knuth",14,1,0
+"Knuth",14,2,0
+"Knuth",14,3,0
+"Knuth",14,4,0
+"Knuth",14,5,0
+"Knuth",14,6,0
+"Knuth",14,7,0
+"Knuth",14,8,0
+"Knuth",14,9,0
+"Knuth",14,10,0
+"Knuth",14,11,0
+"Knuth",14,12,0
+"Knuth",14,13,0
+"Knuth",14,14,1
+"Knuth",14,15,0.525
+"Knuth",14,16,0.253
+"Knuth",14,17,0.878
+"Knuth",14,18,0.44
+"Knuth",14,19,0.215
+"Knuth",14,20,0.882
+"Knuth",14,21,0.562
+"Knuth",14,22,0.279
+"Knuth",14,23,0.857
+"Knuth",14,24,0.452
+"Knuth",14,25,0.773
+"Knuth",14,26,0.4
+"Knuth",14,27,0.206
+"Knuth",14,28,0.102
+"Knuth",14,29,0.95
+"Knuth",14,30,0.512
+"Knuth",14,31,0.256
+"Knuth",15,0,0
+"Knuth",15,1,0
+"Knuth",15,2,0
+"Knuth",15,3,0
+"Knuth",15,4,0
+"Knuth",15,5,0
+"Knuth",15,6,0
+"Knuth",15,7,0
+"Knuth",15,8,0
+"Knuth",15,9,0
+"Knuth",15,10,0
+"Knuth",15,11,0
+"Knuth",15,12,0
+"Knuth",15,13,0
+"Knuth",15,14,0
+"Knuth",15,15,1
+"Knuth",15,16,0.506
+"Knuth",15,17,0.261
+"Knuth",15,18,0.873
+"Knuth",15,19,0.429
+"Knuth",15,20,0.219
+"Knuth",15,21,0.903
+"Knuth",15,22,0.571
+"Knuth",15,23,0.291
+"Knuth",15,24,0.855
+"Knuth",15,25,0.421
+"Knuth",15,26,0.801
+"Knuth",15,27,0.387
+"Knuth",15,28,0.213
+"Knuth",15,29,0.107
+"Knuth",15,30,0.949
+"Knuth",15,31,0.508
+"Knuth",16,0,0
+"Knuth",16,1,0
+"Knuth",16,2,0
+"Knuth",16,3,0
+"Knuth",16,4,0
+"Knuth",16,5,0
+"Knuth",16,6,0
+"Knuth",16,7,0
+"Knuth",16,8,0
+"Knuth",16,9,0
+"Knuth",16,10,0
+"Knuth",16,11,0
+"Knuth",16,12,0
+"Knuth",16,13,0
+"Knuth",16,14,0
+"Knuth",16,15,0
+"Knuth",16,16,1
+"Knuth",16,17,0.492
+"Knuth",16,18,0.231
+"Knuth",16,19,0.887
+"Knuth",16,20,0.457
+"Knuth",16,21,0.232
+"Knuth",16,22,0.886
+"Knuth",16,23,0.566
+"Knuth",16,24,0.282
+"Knuth",16,25,0.865
+"Knuth",16,26,0.448
+"Knuth",16,27,0.779
+"Knuth",16,28,0.409
+"Knuth",16,29,0.206
+"Knuth",16,30,0.103
+"Knuth",16,31,0.949
+"Knuth",17,0,0
+"Knuth",17,1,0
+"Knuth",17,2,0
+"Knuth",17,3,0
+"Knuth",17,4,0
+"Knuth",17,5,0
+"Knuth",17,6,0
+"Knuth",17,7,0
+"Knuth",17,8,0
+"Knuth",17,9,0
+"Knuth",17,10,0
+"Knuth",17,11,0
+"Knuth",17,12,0
+"Knuth",17,13,0
+"Knuth",17,14,0
+"Knuth",17,15,0
+"Knuth",17,16,0
+"Knuth",17,17,1
+"Knuth",17,18,0.505
+"Knuth",17,19,0.259
+"Knuth",17,20,0.857
+"Knuth",17,21,0.421
+"Knuth",17,22,0.211
+"Knuth",17,23,0.882
+"Knuth",17,24,0.576
+"Knuth",17,25,0.287
+"Knuth",17,26,0.847
+"Knuth",17,27,0.439
+"Knuth",17,28,0.764
+"Knuth",17,29,0.399
+"Knuth",17,30,0.197
+"Knuth",17,31,0.108
+"Knuth",18,0,0
+"Knuth",18,1,0
+"Knuth",18,2,0
+"Knuth",18,3,0
+"Knuth",18,4,0
+"Knuth",18,5,0
+"Knuth",18,6,0
+"Knuth",18,7,0
+"Knuth",18,8,0
+"Knuth",18,9,0
+"Knuth",18,10,0
+"Knuth",18,11,0
+"Knuth",18,12,0
+"Knuth",18,13,0
+"Knuth",18,14,0
+"Knuth",18,15,0
+"Knuth",18,16,0
+"Knuth",18,17,0
+"Knuth",18,18,1
+"Knuth",18,19,0.477
+"Knuth",18,20,0.244
+"Knuth",18,21,0.898
+"Knuth",18,22,0.455
+"Knuth",18,23,0.223
+"Knuth",18,24,0.886
+"Knuth",18,25,0.559
+"Knuth",18,26,0.262
+"Knuth",18,27,0.872
+"Knuth",18,28,0.456
+"Knuth",18,29,0.781
+"Knuth",18,30,0.396
+"Knuth",18,31,0.186
+"Knuth",19,0,0
+"Knuth",19,1,0
+"Knuth",19,2,0
+"Knuth",19,3,0
+"Knuth",19,4,0
+"Knuth",19,5,0
+"Knuth",19,6,0
+"Knuth",19,7,0
+"Knuth",19,8,0
+"Knuth",19,9,0
+"Knuth",19,10,0
+"Knuth",19,11,0
+"Knuth",19,12,0
+"Knuth",19,13,0
+"Knuth",19,14,0
+"Knuth",19,15,0
+"Knuth",19,16,0
+"Knuth",19,17,0
+"Knuth",19,18,0
+"Knuth",19,19,1
+"Knuth",19,20,0.482
+"Knuth",19,21,0.221
+"Knuth",19,22,0.893
+"Knuth",19,23,0.442
+"Knuth",19,24,0.22
+"Knuth",19,25,0.905
+"Knuth",19,26,0.555
+"Knuth",19,27,0.28
+"Knuth",19,28,0.85
+"Knuth",19,29,0.447
+"Knuth",19,30,0.772
+"Knuth",19,31,0.39
+"Knuth",20,0,0
+"Knuth",20,1,0
+"Knuth",20,2,0
+"Knuth",20,3,0
+"Knuth",20,4,0
+"Knuth",20,5,0
+"Knuth",20,6,0
+"Knuth",20,7,0
+"Knuth",20,8,0
+"Knuth",20,9,0
+"Knuth",20,10,0
+"Knuth",20,11,0
+"Knuth",20,12,0
+"Knuth",20,13,0
+"Knuth",20,14,0
+"Knuth",20,15,0
+"Knuth",20,16,0
+"Knuth",20,17,0
+"Knuth",20,18,0
+"Knuth",20,19,0
+"Knuth",20,20,1
+"Knuth",20,21,0.513
+"Knuth",20,22,0.248
+"Knuth",20,23,0.874
+"Knuth",20,24,0.432
+"Knuth",20,25,0.222
+"Knuth",20,26,0.892
+"Knuth",20,27,0.561
+"Knuth",20,28,0.275
+"Knuth",20,29,0.875
+"Knuth",20,30,0.439
+"Knuth",20,31,0.783
+"Knuth",21,0,0
+"Knuth",21,1,0
+"Knuth",21,2,0
+"Knuth",21,3,0
+"Knuth",21,4,0
+"Knuth",21,5,0
+"Knuth",21,6,0
+"Knuth",21,7,0
+"Knuth",21,8,0
+"Knuth",21,9,0
+"Knuth",21,10,0
+"Knuth",21,11,0
+"Knuth",21,12,0
+"Knuth",21,13,0
+"Knuth",21,14,0
+"Knuth",21,15,0
+"Knuth",21,16,0
+"Knuth",21,17,0
+"Knuth",21,18,0
+"Knuth",21,19,0
+"Knuth",21,20,0
+"Knuth",21,21,1
+"Knuth",21,22,0.497
+"Knuth",21,23,0.223
+"Knuth",21,24,0.885
+"Knuth",21,25,0.449
+"Knuth",21,26,0.226
+"Knuth",21,27,0.887
+"Knuth",21,28,0.557
+"Knuth",21,29,0.274
+"Knuth",21,30,0.853
+"Knuth",21,31,0.413
+"Knuth",22,0,0
+"Knuth",22,1,0
+"Knuth",22,2,0
+"Knuth",22,3,0
+"Knuth",22,4,0
+"Knuth",22,5,0
+"Knuth",22,6,0
+"Knuth",22,7,0
+"Knuth",22,8,0
+"Knuth",22,9,0
+"Knuth",22,10,0
+"Knuth",22,11,0
+"Knuth",22,12,0
+"Knuth",22,13,0
+"Knuth",22,14,0
+"Knuth",22,15,0
+"Knuth",22,16,0
+"Knuth",22,17,0
+"Knuth",22,18,0
+"Knuth",22,19,0
+"Knuth",22,20,0
+"Knuth",22,21,0
+"Knuth",22,22,1
+"Knuth",22,23,0.512
+"Knuth",22,24,0.258
+"Knuth",22,25,0.865
+"Knuth",22,26,0.432
+"Knuth",22,27,0.216
+"Knuth",22,28,0.886
+"Knuth",22,29,0.536
+"Knuth",22,30,0.264
+"Knuth",22,31,0.864
+"Knuth",23,0,0
+"Knuth",23,1,0
+"Knuth",23,2,0
+"Knuth",23,3,0
+"Knuth",23,4,0
+"Knuth",23,5,0
+"Knuth",23,6,0
+"Knuth",23,7,0
+"Knuth",23,8,0
+"Knuth",23,9,0
+"Knuth",23,10,0
+"Knuth",23,11,0
+"Knuth",23,12,0
+"Knuth",23,13,0
+"Knuth",23,14,0
+"Knuth",23,15,0
+"Knuth",23,16,0
+"Knuth",23,17,0
+"Knuth",23,18,0
+"Knuth",23,19,0
+"Knuth",23,20,0
+"Knuth",23,21,0
+"Knuth",23,22,0
+"Knuth",23,23,1
+"Knuth",23,24,0.486
+"Knuth",23,25,0.247
+"Knuth",23,26,0.882
+"Knuth",23,27,0.441
+"Knuth",23,28,0.242
+"Knuth",23,29,0.89
+"Knuth",23,30,0.524
+"Knuth",23,31,0.255
+"Knuth",24,0,0
+"Knuth",24,1,0
+"Knuth",24,2,0
+"Knuth",24,3,0
+"Knuth",24,4,0
+"Knuth",24,5,0
+"Knuth",24,6,0
+"Knuth",24,7,0
+"Knuth",24,8,0
+"Knuth",24,9,0
+"Knuth",24,10,0
+"Knuth",24,11,0
+"Knuth",24,12,0
+"Knuth",24,13,0
+"Knuth",24,14,0
+"Knuth",24,15,0
+"Knuth",24,16,0
+"Knuth",24,17,0
+"Knuth",24,18,0
+"Knuth",24,19,0
+"Knuth",24,20,0
+"Knuth",24,21,0
+"Knuth",24,22,0
+"Knuth",24,23,0
+"Knuth",24,24,1
+"Knuth",24,25,0.519
+"Knuth",24,26,0.27
+"Knuth",24,27,0.867
+"Knuth",24,28,0.422
+"Knuth",24,29,0.214
+"Knuth",24,30,0.898
+"Knuth",24,31,0.552
+"Knuth",25,0,0
+"Knuth",25,1,0
+"Knuth",25,2,0
+"Knuth",25,3,0
+"Knuth",25,4,0
+"Knuth",25,5,0
+"Knuth",25,6,0
+"Knuth",25,7,0
+"Knuth",25,8,0
+"Knuth",25,9,0
+"Knuth",25,10,0
+"Knuth",25,11,0
+"Knuth",25,12,0
+"Knuth",25,13,0
+"Knuth",25,14,0
+"Knuth",25,15,0
+"Knuth",25,16,0
+"Knuth",25,17,0
+"Knuth",25,18,0
+"Knuth",25,19,0
+"Knuth",25,20,0
+"Knuth",25,21,0
+"Knuth",25,22,0
+"Knuth",25,23,0
+"Knuth",25,24,0
+"Knuth",25,25,1
+"Knuth",25,26,0.505
+"Knuth",25,27,0.26
+"Knuth",25,28,0.865
+"Knuth",25,29,0.42
+"Knuth",25,30,0.219
+"Knuth",25,31,0.888
+"Knuth",26,0,0
+"Knuth",26,1,0
+"Knuth",26,2,0
+"Knuth",26,3,0
+"Knuth",26,4,0
+"Knuth",26,5,0
+"Knuth",26,6,0
+"Knuth",26,7,0
+"Knuth",26,8,0
+"Knuth",26,9,0
+"Knuth",26,10,0
+"Knuth",26,11,0
+"Knuth",26,12,0
+"Knuth",26,13,0
+"Knuth",26,14,0
+"Knuth",26,15,0
+"Knuth",26,16,0
+"Knuth",26,17,0
+"Knuth",26,18,0
+"Knuth",26,19,0
+"Knuth",26,20,0
+"Knuth",26,21,0
+"Knuth",26,22,0
+"Knuth",26,23,0
+"Knuth",26,24,0
+"Knuth",26,25,0
+"Knuth",26,26,1
+"Knuth",26,27,0.479
+"Knuth",26,28,0.254
+"Knuth",26,29,0.879
+"Knuth",26,30,0.44
+"Knuth",26,31,0.217
+"Knuth",27,0,0
+"Knuth",27,1,0
+"Knuth",27,2,0
+"Knuth",27,3,0
+"Knuth",27,4,0
+"Knuth",27,5,0
+"Knuth",27,6,0
+"Knuth",27,7,0
+"Knuth",27,8,0
+"Knuth",27,9,0
+"Knuth",27,10,0
+"Knuth",27,11,0
+"Knuth",27,12,0
+"Knuth",27,13,0
+"Knuth",27,14,0
+"Knuth",27,15,0
+"Knuth",27,16,0
+"Knuth",27,17,0
+"Knuth",27,18,0
+"Knuth",27,19,0
+"Knuth",27,20,0
+"Knuth",27,21,0
+"Knuth",27,22,0
+"Knuth",27,23,0
+"Knuth",27,24,0
+"Knuth",27,25,0
+"Knuth",27,26,0
+"Knuth",27,27,1
+"Knuth",27,28,0.507
+"Knuth",27,29,0.244
+"Knuth",27,30,0.871
+"Knuth",27,31,0.431
+"Knuth",28,0,0
+"Knuth",28,1,0
+"Knuth",28,2,0
+"Knuth",28,3,0
+"Knuth",28,4,0
+"Knuth",28,5,0
+"Knuth",28,6,0
+"Knuth",28,7,0
+"Knuth",28,8,0
+"Knuth",28,9,0
+"Knuth",28,10,0
+"Knuth",28,11,0
+"Knuth",28,12,0
+"Knuth",28,13,0
+"Knuth",28,14,0
+"Knuth",28,15,0
+"Knuth",28,16,0
+"Knuth",28,17,0
+"Knuth",28,18,0
+"Knuth",28,19,0
+"Knuth",28,20,0
+"Knuth",28,21,0
+"Knuth",28,22,0
+"Knuth",28,23,0
+"Knuth",28,24,0
+"Knuth",28,25,0
+"Knuth",28,26,0
+"Knuth",28,27,0
+"Knuth",28,28,1
+"Knuth",28,29,0.487
+"Knuth",28,30,0.23
+"Knuth",28,31,0.88
+"Knuth",29,0,0
+"Knuth",29,1,0
+"Knuth",29,2,0
+"Knuth",29,3,0
+"Knuth",29,4,0
+"Knuth",29,5,0
+"Knuth",29,6,0
+"Knuth",29,7,0
+"Knuth",29,8,0
+"Knuth",29,9,0
+"Knuth",29,10,0
+"Knuth",29,11,0
+"Knuth",29,12,0
+"Knuth",29,13,0
+"Knuth",29,14,0
+"Knuth",29,15,0
+"Knuth",29,16,0
+"Knuth",29,17,0
+"Knuth",29,18,0
+"Knuth",29,19,0
+"Knuth",29,20,0
+"Knuth",29,21,0
+"Knuth",29,22,0
+"Knuth",29,23,0
+"Knuth",29,24,0
+"Knuth",29,25,0
+"Knuth",29,26,0
+"Knuth",29,27,0
+"Knuth",29,28,0
+"Knuth",29,29,1
+"Knuth",29,30,0.482
+"Knuth",29,31,0.224
+"Knuth",30,0,0
+"Knuth",30,1,0
+"Knuth",30,2,0
+"Knuth",30,3,0
+"Knuth",30,4,0
+"Knuth",30,5,0
+"Knuth",30,6,0
+"Knuth",30,7,0
+"Knuth",30,8,0
+"Knuth",30,9,0
+"Knuth",30,10,0
+"Knuth",30,11,0
+"Knuth",30,12,0
+"Knuth",30,13,0
+"Knuth",30,14,0
+"Knuth",30,15,0
+"Knuth",30,16,0
+"Knuth",30,17,0
+"Knuth",30,18,0
+"Knuth",30,19,0
+"Knuth",30,20,0
+"Knuth",30,21,0
+"Knuth",30,22,0
+"Knuth",30,23,0
+"Knuth",30,24,0
+"Knuth",30,25,0
+"Knuth",30,26,0
+"Knuth",30,27,0
+"Knuth",30,28,0
+"Knuth",30,29,0
+"Knuth",30,30,1
+"Knuth",30,31,0.493
+"Knuth",31,0,0
+"Knuth",31,1,0
+"Knuth",31,2,0
+"Knuth",31,3,0
+"Knuth",31,4,0
+"Knuth",31,5,0
+"Knuth",31,6,0
+"Knuth",31,7,0
+"Knuth",31,8,0
+"Knuth",31,9,0
+"Knuth",31,10,0
+"Knuth",31,11,0
+"Knuth",31,12,0
+"Knuth",31,13,0
+"Knuth",31,14,0
+"Knuth",31,15,0
+"Knuth",31,16,0
+"Knuth",31,17,0
+"Knuth",31,18,0
+"Knuth",31,19,0
+"Knuth",31,20,0
+"Knuth",31,21,0
+"Knuth",31,22,0
+"Knuth",31,23,0
+"Knuth",31,24,0
+"Knuth",31,25,0
+"Knuth",31,26,0
+"Knuth",31,27,0
+"Knuth",31,28,0
+"Knuth",31,29,0
+"Knuth",31,30,0
+"Knuth",31,31,1
+"Jenkins",0,0,0.511
+"Jenkins",0,1,0.501
+"Jenkins",0,2,0.484
+"Jenkins",0,3,0.495
+"Jenkins",0,4,0.51
+"Jenkins",0,5,0.495
+"Jenkins",0,6,0.509
+"Jenkins",0,7,0.496
+"Jenkins",0,8,0.498
+"Jenkins",0,9,0.514
+"Jenkins",0,10,0.499
+"Jenkins",0,11,0.484
+"Jenkins",0,12,0.485
+"Jenkins",0,13,0.481
+"Jenkins",0,14,0.486
+"Jenkins",0,15,0.504
+"Jenkins",0,16,0.507
+"Jenkins",0,17,0.494
+"Jenkins",0,18,0.494
+"Jenkins",0,19,0.519
+"Jenkins",0,20,0.494
+"Jenkins",0,21,0.512
+"Jenkins",0,22,0.505
+"Jenkins",0,23,0.499
+"Jenkins",0,24,0.485
+"Jenkins",0,25,0.486
+"Jenkins",0,26,0.493
+"Jenkins",0,27,0.502
+"Jenkins",0,28,0.508
+"Jenkins",0,29,0.508
+"Jenkins",0,30,0.475
+"Jenkins",0,31,0.499
+"Jenkins",1,0,0.509
+"Jenkins",1,1,0.487
+"Jenkins",1,2,0.498
+"Jenkins",1,3,0.503
+"Jenkins",1,4,0.492
+"Jenkins",1,5,0.5
+"Jenkins",1,6,0.512
+"Jenkins",1,7,0.5
+"Jenkins",1,8,0.51
+"Jenkins",1,9,0.471
+"Jenkins",1,10,0.515
+"Jenkins",1,11,0.503
+"Jenkins",1,12,0.504
+"Jenkins",1,13,0.518
+"Jenkins",1,14,0.463
+"Jenkins",1,15,0.49
+"Jenkins",1,16,0.512
+"Jenkins",1,17,0.5
+"Jenkins",1,18,0.507
+"Jenkins",1,19,0.496
+"Jenkins",1,20,0.5
+"Jenkins",1,21,0.519
+"Jenkins",1,22,0.484
+"Jenkins",1,23,0.521
+"Jenkins",1,24,0.497
+"Jenkins",1,25,0.496
+"Jenkins",1,26,0.487
+"Jenkins",1,27,0.525
+"Jenkins",1,28,0.488
+"Jenkins",1,29,0.507
+"Jenkins",1,30,0.499
+"Jenkins",1,31,0.483
+"Jenkins",2,0,0.502
+"Jenkins",2,1,0.499
+"Jenkins",2,2,0.499
+"Jenkins",2,3,0.504
+"Jenkins",2,4,0.515
+"Jenkins",2,5,0.518
+"Jenkins",2,6,0.486
+"Jenkins",2,7,0.51
+"Jenkins",2,8,0.5
+"Jenkins",2,9,0.497
+"Jenkins",2,10,0.494
+"Jenkins",2,11,0.532
+"Jenkins",2,12,0.496
+"Jenkins",2,13,0.493
+"Jenkins",2,14,0.517
+"Jenkins",2,15,0.495
+"Jenkins",2,16,0.502
+"Jenkins",2,17,0.544
+"Jenkins",2,18,0.481
+"Jenkins",2,19,0.503
+"Jenkins",2,20,0.474
+"Jenkins",2,21,0.501
+"Jenkins",2,22,0.523
+"Jenkins",2,23,0.469
+"Jenkins",2,24,0.511
+"Jenkins",2,25,0.505
+"Jenkins",2,26,0.492
+"Jenkins",2,27,0.521
+"Jenkins",2,28,0.514
+"Jenkins",2,29,0.518
+"Jenkins",2,30,0.495
+"Jenkins",2,31,0.494
+"Jenkins",3,0,0.485
+"Jenkins",3,1,0.496
+"Jenkins",3,2,0.51
+"Jenkins",3,3,0.5
+"Jenkins",3,4,0.488
+"Jenkins",3,5,0.489
+"Jenkins",3,6,0.501
+"Jenkins",3,7,0.489
+"Jenkins",3,8,0.487
+"Jenkins",3,9,0.505
+"Jenkins",3,10,0.512
+"Jenkins",3,11,0.532
+"Jenkins",3,12,0.495
+"Jenkins",3,13,0.509
+"Jenkins",3,14,0.497
+"Jenkins",3,15,0.493
+"Jenkins",3,16,0.519
+"Jenkins",3,17,0.511
+"Jenkins",3,18,0.494
+"Jenkins",3,19,0.519
+"Jenkins",3,20,0.489
+"Jenkins",3,21,0.478
+"Jenkins",3,22,0.502
+"Jenkins",3,23,0.49
+"Jenkins",3,24,0.476
+"Jenkins",3,25,0.503
+"Jenkins",3,26,0.489
+"Jenkins",3,27,0.518
+"Jenkins",3,28,0.475
+"Jenkins",3,29,0.502
+"Jenkins",3,30,0.511
+"Jenkins",3,31,0.493
+"Jenkins",4,0,0.511
+"Jenkins",4,1,0.525
+"Jenkins",4,2,0.488
+"Jenkins",4,3,0.493
+"Jenkins",4,4,0.497
+"Jenkins",4,5,0.527
+"Jenkins",4,6,0.488
+"Jenkins",4,7,0.489
+"Jenkins",4,8,0.493
+"Jenkins",4,9,0.498
+"Jenkins",4,10,0.48
+"Jenkins",4,11,0.49
+"Jenkins",4,12,0.49
+"Jenkins",4,13,0.5
+"Jenkins",4,14,0.517
+"Jenkins",4,15,0.485
+"Jenkins",4,16,0.511
+"Jenkins",4,17,0.517
+"Jenkins",4,18,0.478
+"Jenkins",4,19,0.488
+"Jenkins",4,20,0.482
+"Jenkins",4,21,0.495
+"Jenkins",4,22,0.527
+"Jenkins",4,23,0.487
+"Jenkins",4,24,0.498
+"Jenkins",4,25,0.501
+"Jenkins",4,26,0.514
+"Jenkins",4,27,0.479
+"Jenkins",4,28,0.499
+"Jenkins",4,29,0.497
+"Jenkins",4,30,0.49
+"Jenkins",4,31,0.509
+"Jenkins",5,0,0.506
+"Jenkins",5,1,0.49
+"Jenkins",5,2,0.462
+"Jenkins",5,3,0.501
+"Jenkins",5,4,0.466
+"Jenkins",5,5,0.477
+"Jenkins",5,6,0.528
+"Jenkins",5,7,0.505
+"Jenkins",5,8,0.535
+"Jenkins",5,9,0.495
+"Jenkins",5,10,0.53
+"Jenkins",5,11,0.473
+"Jenkins",5,12,0.488
+"Jenkins",5,13,0.504
+"Jenkins",5,14,0.495
+"Jenkins",5,15,0.511
+"Jenkins",5,16,0.493
+"Jenkins",5,17,0.48
+"Jenkins",5,18,0.5
+"Jenkins",5,19,0.494
+"Jenkins",5,20,0.522
+"Jenkins",5,21,0.503
+"Jenkins",5,22,0.49
+"Jenkins",5,23,0.498
+"Jenkins",5,24,0.493
+"Jenkins",5,25,0.472
+"Jenkins",5,26,0.494
+"Jenkins",5,27,0.492
+"Jenkins",5,28,0.509
+"Jenkins",5,29,0.491
+"Jenkins",5,30,0.505
+"Jenkins",5,31,0.495
+"Jenkins",6,0,0.503
+"Jenkins",6,1,0.527
+"Jenkins",6,2,0.49
+"Jenkins",6,3,0.51
+"Jenkins",6,4,0.504
+"Jenkins",6,5,0.502
+"Jenkins",6,6,0.504
+"Jenkins",6,7,0.489
+"Jenkins",6,8,0.536
+"Jenkins",6,9,0.503
+"Jenkins",6,10,0.477
+"Jenkins",6,11,0.512
+"Jenkins",6,12,0.507
+"Jenkins",6,13,0.483
+"Jenkins",6,14,0.492
+"Jenkins",6,15,0.519
+"Jenkins",6,16,0.522
+"Jenkins",6,17,0.513
+"Jenkins",6,18,0.474
+"Jenkins",6,19,0.494
+"Jenkins",6,20,0.484
+"Jenkins",6,21,0.499
+"Jenkins",6,22,0.516
+"Jenkins",6,23,0.506
+"Jenkins",6,24,0.504
+"Jenkins",6,25,0.479
+"Jenkins",6,26,0.495
+"Jenkins",6,27,0.478
+"Jenkins",6,28,0.493
+"Jenkins",6,29,0.511
+"Jenkins",6,30,0.469
+"Jenkins",6,31,0.466
+"Jenkins",7,0,0.497
+"Jenkins",7,1,0.493
+"Jenkins",7,2,0.52
+"Jenkins",7,3,0.477
+"Jenkins",7,4,0.507
+"Jenkins",7,5,0.485
+"Jenkins",7,6,0.491
+"Jenkins",7,7,0.515
+"Jenkins",7,8,0.515
+"Jenkins",7,9,0.462
+"Jenkins",7,10,0.491
+"Jenkins",7,11,0.447
+"Jenkins",7,12,0.5
+"Jenkins",7,13,0.5
+"Jenkins",7,14,0.478
+"Jenkins",7,15,0.51
+"Jenkins",7,16,0.51
+"Jenkins",7,17,0.491
+"Jenkins",7,18,0.511
+"Jenkins",7,19,0.528
+"Jenkins",7,20,0.49
+"Jenkins",7,21,0.508
+"Jenkins",7,22,0.506
+"Jenkins",7,23,0.491
+"Jenkins",7,24,0.49
+"Jenkins",7,25,0.48
+"Jenkins",7,26,0.517
+"Jenkins",7,27,0.499
+"Jenkins",7,28,0.478
+"Jenkins",7,29,0.481
+"Jenkins",7,30,0.475
+"Jenkins",7,31,0.479
+"Jenkins",8,0,0.503
+"Jenkins",8,1,0.485
+"Jenkins",8,2,0.518
+"Jenkins",8,3,0.486
+"Jenkins",8,4,0.492
+"Jenkins",8,5,0.509
+"Jenkins",8,6,0.492
+"Jenkins",8,7,0.454
+"Jenkins",8,8,0.53
+"Jenkins",8,9,0.496
+"Jenkins",8,10,0.462
+"Jenkins",8,11,0.489
+"Jenkins",8,12,0.498
+"Jenkins",8,13,0.495
+"Jenkins",8,14,0.492
+"Jenkins",8,15,0.458
+"Jenkins",8,16,0.515
+"Jenkins",8,17,0.473
+"Jenkins",8,18,0.51
+"Jenkins",8,19,0.495
+"Jenkins",8,20,0.494
+"Jenkins",8,21,0.51
+"Jenkins",8,22,0.493
+"Jenkins",8,23,0.504
+"Jenkins",8,24,0.5
+"Jenkins",8,25,0.507
+"Jenkins",8,26,0.517
+"Jenkins",8,27,0.487
+"Jenkins",8,28,0.502
+"Jenkins",8,29,0.497
+"Jenkins",8,30,0.488
+"Jenkins",8,31,0.528
+"Jenkins",9,0,0.495
+"Jenkins",9,1,0.508
+"Jenkins",9,2,0.507
+"Jenkins",9,3,0.484
+"Jenkins",9,4,0.485
+"Jenkins",9,5,0.494
+"Jenkins",9,6,0.502
+"Jenkins",9,7,0.46
+"Jenkins",9,8,0.518
+"Jenkins",9,9,0.526
+"Jenkins",9,10,0.495
+"Jenkins",9,11,0.485
+"Jenkins",9,12,0.475
+"Jenkins",9,13,0.517
+"Jenkins",9,14,0.513
+"Jenkins",9,15,0.476
+"Jenkins",9,16,0.488
+"Jenkins",9,17,0.514
+"Jenkins",9,18,0.506
+"Jenkins",9,19,0.506
+"Jenkins",9,20,0.514
+"Jenkins",9,21,0.493
+"Jenkins",9,22,0.491
+"Jenkins",9,23,0.481
+"Jenkins",9,24,0.497
+"Jenkins",9,25,0.512
+"Jenkins",9,26,0.491
+"Jenkins",9,27,0.495
+"Jenkins",9,28,0.511
+"Jenkins",9,29,0.492
+"Jenkins",9,30,0.491
+"Jenkins",9,31,0.493
+"Jenkins",10,0,0.469
+"Jenkins",10,1,0.506
+"Jenkins",10,2,0.476
+"Jenkins",10,3,0.52
+"Jenkins",10,4,0.504
+"Jenkins",10,5,0.496
+"Jenkins",10,6,0.509
+"Jenkins",10,7,0.489
+"Jenkins",10,8,0.497
+"Jenkins",10,9,0.505
+"Jenkins",10,10,0.519
+"Jenkins",10,11,0.529
+"Jenkins",10,12,0.487
+"Jenkins",10,13,0.514
+"Jenkins",10,14,0.512
+"Jenkins",10,15,0.473
+"Jenkins",10,16,0.499
+"Jenkins",10,17,0.511
+"Jenkins",10,18,0.483
+"Jenkins",10,19,0.505
+"Jenkins",10,20,0.493
+"Jenkins",10,21,0.496
+"Jenkins",10,22,0.496
+"Jenkins",10,23,0.497
+"Jenkins",10,24,0.497
+"Jenkins",10,25,0.518
+"Jenkins",10,26,0.463
+"Jenkins",10,27,0.468
+"Jenkins",10,28,0.49
+"Jenkins",10,29,0.52
+"Jenkins",10,30,0.523
+"Jenkins",10,31,0.48
+"Jenkins",11,0,0.507
+"Jenkins",11,1,0.505
+"Jenkins",11,2,0.514
+"Jenkins",11,3,0.488
+"Jenkins",11,4,0.518
+"Jenkins",11,5,0.489
+"Jenkins",11,6,0.498
+"Jenkins",11,7,0.51
+"Jenkins",11,8,0.489
+"Jenkins",11,9,0.479
+"Jenkins",11,10,0.51
+"Jenkins",11,11,0.533
+"Jenkins",11,12,0.476
+"Jenkins",11,13,0.517
+"Jenkins",11,14,0.513
+"Jenkins",11,15,0.505
+"Jenkins",11,16,0.47
+"Jenkins",11,17,0.471
+"Jenkins",11,18,0.495
+"Jenkins",11,19,0.514
+"Jenkins",11,20,0.473
+"Jenkins",11,21,0.461
+"Jenkins",11,22,0.515
+"Jenkins",11,23,0.483
+"Jenkins",11,24,0.508
+"Jenkins",11,25,0.502
+"Jenkins",11,26,0.502
+"Jenkins",11,27,0.495
+"Jenkins",11,28,0.501
+"Jenkins",11,29,0.493
+"Jenkins",11,30,0.538
+"Jenkins",11,31,0.513
+"Jenkins",12,0,0.508
+"Jenkins",12,1,0.524
+"Jenkins",12,2,0.5
+"Jenkins",12,3,0.483
+"Jenkins",12,4,0.512
+"Jenkins",12,5,0.524
+"Jenkins",12,6,0.511
+"Jenkins",12,7,0.529
+"Jenkins",12,8,0.499
+"Jenkins",12,9,0.51
+"Jenkins",12,10,0.526
+"Jenkins",12,11,0.521
+"Jenkins",12,12,0.502
+"Jenkins",12,13,0.482
+"Jenkins",12,14,0.502
+"Jenkins",12,15,0.534
+"Jenkins",12,16,0.492
+"Jenkins",12,17,0.491
+"Jenkins",12,18,0.489
+"Jenkins",12,19,0.514
+"Jenkins",12,20,0.509
+"Jenkins",12,21,0.479
+"Jenkins",12,22,0.478
+"Jenkins",12,23,0.496
+"Jenkins",12,24,0.508
+"Jenkins",12,25,0.498
+"Jenkins",12,26,0.501
+"Jenkins",12,27,0.524
+"Jenkins",12,28,0.497
+"Jenkins",12,29,0.521
+"Jenkins",12,30,0.472
+"Jenkins",12,31,0.495
+"Jenkins",13,0,0.505
+"Jenkins",13,1,0.491
+"Jenkins",13,2,0.49
+"Jenkins",13,3,0.482
+"Jenkins",13,4,0.49
+"Jenkins",13,5,0.515
+"Jenkins",13,6,0.491
+"Jenkins",13,7,0.505
+"Jenkins",13,8,0.498
+"Jenkins",13,9,0.51
+"Jenkins",13,10,0.503
+"Jenkins",13,11,0.51
+"Jenkins",13,12,0.507
+"Jenkins",13,13,0.485
+"Jenkins",13,14,0.497
+"Jenkins",13,15,0.505
+"Jenkins",13,16,0.504
+"Jenkins",13,17,0.521
+"Jenkins",13,18,0.507
+"Jenkins",13,19,0.494
+"Jenkins",13,20,0.505
+"Jenkins",13,21,0.518
+"Jenkins",13,22,0.508
+"Jenkins",13,23,0.502
+"Jenkins",13,24,0.519
+"Jenkins",13,25,0.493
+"Jenkins",13,26,0.497
+"Jenkins",13,27,0.483
+"Jenkins",13,28,0.505
+"Jenkins",13,29,0.467
+"Jenkins",13,30,0.493
+"Jenkins",13,31,0.489
+"Jenkins",14,0,0.483
+"Jenkins",14,1,0.506
+"Jenkins",14,2,0.509
+"Jenkins",14,3,0.491
+"Jenkins",14,4,0.517
+"Jenkins",14,5,0.485
+"Jenkins",14,6,0.484
+"Jenkins",14,7,0.506
+"Jenkins",14,8,0.497
+"Jenkins",14,9,0.489
+"Jenkins",14,10,0.484
+"Jenkins",14,11,0.504
+"Jenkins",14,12,0.497
+"Jenkins",14,13,0.506
+"Jenkins",14,14,0.516
+"Jenkins",14,15,0.529
+"Jenkins",14,16,0.511
+"Jenkins",14,17,0.51
+"Jenkins",14,18,0.474
+"Jenkins",14,19,0.503
+"Jenkins",14,20,0.501
+"Jenkins",14,21,0.5
+"Jenkins",14,22,0.471
+"Jenkins",14,23,0.513
+"Jenkins",14,24,0.487
+"Jenkins",14,25,0.518
+"Jenkins",14,26,0.488
+"Jenkins",14,27,0.531
+"Jenkins",14,28,0.508
+"Jenkins",14,29,0.483
+"Jenkins",14,30,0.526
+"Jenkins",14,31,0.491
+"Jenkins",15,0,0.496
+"Jenkins",15,1,0.504
+"Jenkins",15,2,0.54
+"Jenkins",15,3,0.515
+"Jenkins",15,4,0.496
+"Jenkins",15,5,0.477
+"Jenkins",15,6,0.479
+"Jenkins",15,7,0.533
+"Jenkins",15,8,0.496
+"Jenkins",15,9,0.524
+"Jenkins",15,10,0.521
+"Jenkins",15,11,0.53
+"Jenkins",15,12,0.502
+"Jenkins",15,13,0.527
+"Jenkins",15,14,0.485
+"Jenkins",15,15,0.492
+"Jenkins",15,16,0.508
+"Jenkins",15,17,0.499
+"Jenkins",15,18,0.449
+"Jenkins",15,19,0.484
+"Jenkins",15,20,0.494
+"Jenkins",15,21,0.507
+"Jenkins",15,22,0.469
+"Jenkins",15,23,0.474
+"Jenkins",15,24,0.499
+"Jenkins",15,25,0.513
+"Jenkins",15,26,0.484
+"Jenkins",15,27,0.504
+"Jenkins",15,28,0.532
+"Jenkins",15,29,0.527
+"Jenkins",15,30,0.524
+"Jenkins",15,31,0.497
+"Jenkins",16,0,0.496
+"Jenkins",16,1,0.52
+"Jenkins",16,2,0.501
+"Jenkins",16,3,0.507
+"Jenkins",16,4,0.502
+"Jenkins",16,5,0.495
+"Jenkins",16,6,0.494
+"Jenkins",16,7,0.493
+"Jenkins",16,8,0.498
+"Jenkins",16,9,0.489
+"Jenkins",16,10,0.487
+"Jenkins",16,11,0.509
+"Jenkins",16,12,0.494
+"Jenkins",16,13,0.518
+"Jenkins",16,14,0.491
+"Jenkins",16,15,0.471
+"Jenkins",16,16,0.518
+"Jenkins",16,17,0.5
+"Jenkins",16,18,0.508
+"Jenkins",16,19,0.523
+"Jenkins",16,20,0.477
+"Jenkins",16,21,0.517
+"Jenkins",16,22,0.493
+"Jenkins",16,23,0.498
+"Jenkins",16,24,0.493
+"Jenkins",16,25,0.503
+"Jenkins",16,26,0.497
+"Jenkins",16,27,0.516
+"Jenkins",16,28,0.518
+"Jenkins",16,29,0.482
+"Jenkins",16,30,0.466
+"Jenkins",16,31,0.501
+"Jenkins",17,0,0.489
+"Jenkins",17,1,0.482
+"Jenkins",17,2,0.507
+"Jenkins",17,3,0.495
+"Jenkins",17,4,0.505
+"Jenkins",17,5,0.511
+"Jenkins",17,6,0.508
+"Jenkins",17,7,0.513
+"Jenkins",17,8,0.524
+"Jenkins",17,9,0.473
+"Jenkins",17,10,0.475
+"Jenkins",17,11,0.513
+"Jenkins",17,12,0.519
+"Jenkins",17,13,0.507
+"Jenkins",17,14,0.481
+"Jenkins",17,15,0.482
+"Jenkins",17,16,0.5
+"Jenkins",17,17,0.468
+"Jenkins",17,18,0.501
+"Jenkins",17,19,0.489
+"Jenkins",17,20,0.501
+"Jenkins",17,21,0.494
+"Jenkins",17,22,0.476
+"Jenkins",17,23,0.507
+"Jenkins",17,24,0.481
+"Jenkins",17,25,0.468
+"Jenkins",17,26,0.489
+"Jenkins",17,27,0.498
+"Jenkins",17,28,0.513
+"Jenkins",17,29,0.492
+"Jenkins",17,30,0.502
+"Jenkins",17,31,0.53
+"Jenkins",18,0,0.5
+"Jenkins",18,1,0.505
+"Jenkins",18,2,0.498
+"Jenkins",18,3,0.48
+"Jenkins",18,4,0.485
+"Jenkins",18,5,0.49
+"Jenkins",18,6,0.518
+"Jenkins",18,7,0.498
+"Jenkins",18,8,0.465
+"Jenkins",18,9,0.502
+"Jenkins",18,10,0.494
+"Jenkins",18,11,0.478
+"Jenkins",18,12,0.505
+"Jenkins",18,13,0.51
+"Jenkins",18,14,0.499
+"Jenkins",18,15,0.499
+"Jenkins",18,16,0.507
+"Jenkins",18,17,0.511
+"Jenkins",18,18,0.497
+"Jenkins",18,19,0.51
+"Jenkins",18,20,0.479
+"Jenkins",18,21,0.488
+"Jenkins",18,22,0.527
+"Jenkins",18,23,0.499
+"Jenkins",18,24,0.499
+"Jenkins",18,25,0.505
+"Jenkins",18,26,0.484
+"Jenkins",18,27,0.503
+"Jenkins",18,28,0.523
+"Jenkins",18,29,0.488
+"Jenkins",18,30,0.506
+"Jenkins",18,31,0.52
+"Jenkins",19,0,0.507
+"Jenkins",19,1,0.516
+"Jenkins",19,2,0.501
+"Jenkins",19,3,0.485
+"Jenkins",19,4,0.497
+"Jenkins",19,5,0.507
+"Jenkins",19,6,0.511
+"Jenkins",19,7,0.495
+"Jenkins",19,8,0.501
+"Jenkins",19,9,0.47
+"Jenkins",19,10,0.477
+"Jenkins",19,11,0.513
+"Jenkins",19,12,0.53
+"Jenkins",19,13,0.484
+"Jenkins",19,14,0.526
+"Jenkins",19,15,0.495
+"Jenkins",19,16,0.483
+"Jenkins",19,17,0.49
+"Jenkins",19,18,0.529
+"Jenkins",19,19,0.481
+"Jenkins",19,20,0.515
+"Jenkins",19,21,0.497
+"Jenkins",19,22,0.511
+"Jenkins",19,23,0.502
+"Jenkins",19,24,0.505
+"Jenkins",19,25,0.524
+"Jenkins",19,26,0.478
+"Jenkins",19,27,0.504
+"Jenkins",19,28,0.482
+"Jenkins",19,29,0.519
+"Jenkins",19,30,0.495
+"Jenkins",19,31,0.512
+"Jenkins",20,0,0.553
+"Jenkins",20,1,0.489
+"Jenkins",20,2,0.503
+"Jenkins",20,3,0.502
+"Jenkins",20,4,0.486
+"Jenkins",20,5,0.527
+"Jenkins",20,6,0.494
+"Jenkins",20,7,0.512
+"Jenkins",20,8,0.488
+"Jenkins",20,9,0.476
+"Jenkins",20,10,0.505
+"Jenkins",20,11,0.476
+"Jenkins",20,12,0.505
+"Jenkins",20,13,0.496
+"Jenkins",20,14,0.488
+"Jenkins",20,15,0.489
+"Jenkins",20,16,0.495
+"Jenkins",20,17,0.503
+"Jenkins",20,18,0.47
+"Jenkins",20,19,0.507
+"Jenkins",20,20,0.51
+"Jenkins",20,21,0.482
+"Jenkins",20,22,0.469
+"Jenkins",20,23,0.53
+"Jenkins",20,24,0.504
+"Jenkins",20,25,0.489
+"Jenkins",20,26,0.514
+"Jenkins",20,27,0.511
+"Jenkins",20,28,0.506
+"Jenkins",20,29,0.507
+"Jenkins",20,30,0.501
+"Jenkins",20,31,0.51
+"Jenkins",21,0,0.493
+"Jenkins",21,1,0.549
+"Jenkins",21,2,0.508
+"Jenkins",21,3,0.472
+"Jenkins",21,4,0.502
+"Jenkins",21,5,0.49
+"Jenkins",21,6,0.507
+"Jenkins",21,7,0.514
+"Jenkins",21,8,0.496
+"Jenkins",21,9,0.49
+"Jenkins",21,10,0.51
+"Jenkins",21,11,0.506
+"Jenkins",21,12,0.543
+"Jenkins",21,13,0.486
+"Jenkins",21,14,0.508
+"Jenkins",21,15,0.489
+"Jenkins",21,16,0.529
+"Jenkins",21,17,0.506
+"Jenkins",21,18,0.502
+"Jenkins",21,19,0.521
+"Jenkins",21,20,0.536
+"Jenkins",21,21,0.493
+"Jenkins",21,22,0.533
+"Jenkins",21,23,0.491
+"Jenkins",21,24,0.488
+"Jenkins",21,25,0.474
+"Jenkins",21,26,0.501
+"Jenkins",21,27,0.522
+"Jenkins",21,28,0.506
+"Jenkins",21,29,0.491
+"Jenkins",21,30,0.492
+"Jenkins",21,31,0.516
+"Jenkins",22,0,0.494
+"Jenkins",22,1,0.525
+"Jenkins",22,2,0.464
+"Jenkins",22,3,0.52
+"Jenkins",22,4,0.487
+"Jenkins",22,5,0.502
+"Jenkins",22,6,0.512
+"Jenkins",22,7,0.506
+"Jenkins",22,8,0.527
+"Jenkins",22,9,0.53
+"Jenkins",22,10,0.503
+"Jenkins",22,11,0.503
+"Jenkins",22,12,0.504
+"Jenkins",22,13,0.517
+"Jenkins",22,14,0.471
+"Jenkins",22,15,0.496
+"Jenkins",22,16,0.494
+"Jenkins",22,17,0.509
+"Jenkins",22,18,0.466
+"Jenkins",22,19,0.521
+"Jenkins",22,20,0.525
+"Jenkins",22,21,0.506
+"Jenkins",22,22,0.483
+"Jenkins",22,23,0.507
+"Jenkins",22,24,0.502
+"Jenkins",22,25,0.501
+"Jenkins",22,26,0.508
+"Jenkins",22,27,0.49
+"Jenkins",22,28,0.499
+"Jenkins",22,29,0.507
+"Jenkins",22,30,0.491
+"Jenkins",22,31,0.509
+"Jenkins",23,0,0.477
+"Jenkins",23,1,0.52
+"Jenkins",23,2,0.475
+"Jenkins",23,3,0.497
+"Jenkins",23,4,0.519
+"Jenkins",23,5,0.506
+"Jenkins",23,6,0.534
+"Jenkins",23,7,0.514
+"Jenkins",23,8,0.516
+"Jenkins",23,9,0.513
+"Jenkins",23,10,0.478
+"Jenkins",23,11,0.468
+"Jenkins",23,12,0.504
+"Jenkins",23,13,0.489
+"Jenkins",23,14,0.503
+"Jenkins",23,15,0.52
+"Jenkins",23,16,0.464
+"Jenkins",23,17,0.482
+"Jenkins",23,18,0.495
+"Jenkins",23,19,0.506
+"Jenkins",23,20,0.51
+"Jenkins",23,21,0.496
+"Jenkins",23,22,0.509
+"Jenkins",23,23,0.512
+"Jenkins",23,24,0.509
+"Jenkins",23,25,0.514
+"Jenkins",23,26,0.515
+"Jenkins",23,27,0.514
+"Jenkins",23,28,0.527
+"Jenkins",23,29,0.509
+"Jenkins",23,30,0.49
+"Jenkins",23,31,0.518
+"Jenkins",24,0,0.494
+"Jenkins",24,1,0.515
+"Jenkins",24,2,0.609
+"Jenkins",24,3,0.487
+"Jenkins",24,4,0.488
+"Jenkins",24,5,0.5
+"Jenkins",24,6,0.47
+"Jenkins",24,7,0.664
+"Jenkins",24,8,0.498
+"Jenkins",24,9,0.376
+"Jenkins",24,10,0.736
+"Jenkins",24,11,0.505
+"Jenkins",24,12,0.35
+"Jenkins",24,13,0.758
+"Jenkins",24,14,0.517
+"Jenkins",24,15,0.537
+"Jenkins",24,16,0.487
+"Jenkins",24,17,0.602
+"Jenkins",24,18,0.477
+"Jenkins",24,19,0.511
+"Jenkins",24,20,0.522
+"Jenkins",24,21,0.472
+"Jenkins",24,22,0.628
+"Jenkins",24,23,0.509
+"Jenkins",24,24,0.44
+"Jenkins",24,25,0.668
+"Jenkins",24,26,0.512
+"Jenkins",24,27,0.433
+"Jenkins",24,28,0.668
+"Jenkins",24,29,0.51
+"Jenkins",24,30,0.458
+"Jenkins",24,31,0.354
+"Jenkins",25,0,0.728
+"Jenkins",25,1,0.526
+"Jenkins",25,2,0.506
+"Jenkins",25,3,0.626
+"Jenkins",25,4,0.51
+"Jenkins",25,5,0.493
+"Jenkins",25,6,0.512
+"Jenkins",25,7,0.427
+"Jenkins",25,8,0.683
+"Jenkins",25,9,0.529
+"Jenkins",25,10,0.385
+"Jenkins",25,11,0.73
+"Jenkins",25,12,0.474
+"Jenkins",25,13,0.348
+"Jenkins",25,14,0.769
+"Jenkins",25,15,0.501
+"Jenkins",25,16,0.521
+"Jenkins",25,17,0.496
+"Jenkins",25,18,0.556
+"Jenkins",25,19,0.502
+"Jenkins",25,20,0.518
+"Jenkins",25,21,0.497
+"Jenkins",25,22,0.453
+"Jenkins",25,23,0.621
+"Jenkins",25,24,0.498
+"Jenkins",25,25,0.436
+"Jenkins",25,26,0.658
+"Jenkins",25,27,0.524
+"Jenkins",25,28,0.434
+"Jenkins",25,29,0.671
+"Jenkins",25,30,0.493
+"Jenkins",25,31,0.448
+"Jenkins",26,0,0.4
+"Jenkins",26,1,0.726
+"Jenkins",26,2,0.516
+"Jenkins",26,3,0.491
+"Jenkins",26,4,0.646
+"Jenkins",26,5,0.474
+"Jenkins",26,6,0.521
+"Jenkins",26,7,0.494
+"Jenkins",26,8,0.413
+"Jenkins",26,9,0.709
+"Jenkins",26,10,0.49
+"Jenkins",26,11,0.391
+"Jenkins",26,12,0.739
+"Jenkins",26,13,0.496
+"Jenkins",26,14,0.342
+"Jenkins",26,15,0.602
+"Jenkins",26,16,0.492
+"Jenkins",26,17,0.514
+"Jenkins",26,18,0.512
+"Jenkins",26,19,0.57
+"Jenkins",26,20,0.483
+"Jenkins",26,21,0.475
+"Jenkins",26,22,0.519
+"Jenkins",26,23,0.464
+"Jenkins",26,24,0.638
+"Jenkins",26,25,0.494
+"Jenkins",26,26,0.454
+"Jenkins",26,27,0.653
+"Jenkins",26,28,0.493
+"Jenkins",26,29,0.419
+"Jenkins",26,30,0.694
+"Jenkins",26,31,0.503
+"Jenkins",27,0,0.51
+"Jenkins",27,1,0.404
+"Jenkins",27,2,0.741
+"Jenkins",27,3,0.495
+"Jenkins",27,4,0.498
+"Jenkins",27,5,0.552
+"Jenkins",27,6,0.478
+"Jenkins",27,7,0.511
+"Jenkins",27,8,0.493
+"Jenkins",27,9,0.428
+"Jenkins",27,10,0.704
+"Jenkins",27,11,0.496
+"Jenkins",27,12,0.381
+"Jenkins",27,13,0.755
+"Jenkins",27,14,0.493
+"Jenkins",27,15,0.467
+"Jenkins",27,16,0.598
+"Jenkins",27,17,0.486
+"Jenkins",27,18,0.5
+"Jenkins",27,19,0.496
+"Jenkins",27,20,0.524
+"Jenkins",27,21,0.494
+"Jenkins",27,22,0.506
+"Jenkins",27,23,0.524
+"Jenkins",27,24,0.452
+"Jenkins",27,25,0.641
+"Jenkins",27,26,0.496
+"Jenkins",27,27,0.463
+"Jenkins",27,28,0.647
+"Jenkins",27,29,0.489
+"Jenkins",27,30,0.437
+"Jenkins",27,31,0.68
+"Jenkins",28,0,0.652
+"Jenkins",28,1,0.504
+"Jenkins",28,2,0.403
+"Jenkins",28,3,0.618
+"Jenkins",28,4,0.489
+"Jenkins",28,5,0.515
+"Jenkins",28,6,0.542
+"Jenkins",28,7,0.486
+"Jenkins",28,8,0.49
+"Jenkins",28,9,0.506
+"Jenkins",28,10,0.42
+"Jenkins",28,11,0.698
+"Jenkins",28,12,0.509
+"Jenkins",28,13,0.387
+"Jenkins",28,14,0.722
+"Jenkins",28,15,0.511
+"Jenkins",28,16,0.489
+"Jenkins",28,17,0.548
+"Jenkins",28,18,0.51
+"Jenkins",28,19,0.496
+"Jenkins",28,20,0.501
+"Jenkins",28,21,0.514
+"Jenkins",28,22,0.497
+"Jenkins",28,23,0.495
+"Jenkins",28,24,0.515
+"Jenkins",28,25,0.448
+"Jenkins",28,26,0.638
+"Jenkins",28,27,0.505
+"Jenkins",28,28,0.423
+"Jenkins",28,29,0.643
+"Jenkins",28,30,0.528
+"Jenkins",28,31,0.451
+"Jenkins",29,0,0.449
+"Jenkins",29,1,0.688
+"Jenkins",29,2,0.514
+"Jenkins",29,3,0.503
+"Jenkins",29,4,0.603
+"Jenkins",29,5,0.499
+"Jenkins",29,6,0.526
+"Jenkins",29,7,0.558
+"Jenkins",29,8,0.492
+"Jenkins",29,9,0.51
+"Jenkins",29,10,0.467
+"Jenkins",29,11,0.425
+"Jenkins",29,12,0.695
+"Jenkins",29,13,0.51
+"Jenkins",29,14,0.387
+"Jenkins",29,15,0.551
+"Jenkins",29,16,0.494
+"Jenkins",29,17,0.497
+"Jenkins",29,18,0.529
+"Jenkins",29,19,0.522
+"Jenkins",29,20,0.484
+"Jenkins",29,21,0.527
+"Jenkins",29,22,0.534
+"Jenkins",29,23,0.477
+"Jenkins",29,24,0.488
+"Jenkins",29,25,0.493
+"Jenkins",29,26,0.436
+"Jenkins",29,27,0.648
+"Jenkins",29,28,0.502
+"Jenkins",29,29,0.478
+"Jenkins",29,30,0.658
+"Jenkins",29,31,0.497
+"Jenkins",30,0,0.488
+"Jenkins",30,1,0.44
+"Jenkins",30,2,0.675
+"Jenkins",30,3,0.527
+"Jenkins",30,4,0.535
+"Jenkins",30,5,0.554
+"Jenkins",30,6,0.483
+"Jenkins",30,7,0.486
+"Jenkins",30,8,0.594
+"Jenkins",30,9,0.497
+"Jenkins",30,10,0.514
+"Jenkins",30,11,0.493
+"Jenkins",30,12,0.434
+"Jenkins",30,13,0.681
+"Jenkins",30,14,0.471
+"Jenkins",30,15,0.511
+"Jenkins",30,16,0.571
+"Jenkins",30,17,0.522
+"Jenkins",30,18,0.468
+"Jenkins",30,19,0.489
+"Jenkins",30,20,0.496
+"Jenkins",30,21,0.485
+"Jenkins",30,22,0.492
+"Jenkins",30,23,0.536
+"Jenkins",30,24,0.508
+"Jenkins",30,25,0.511
+"Jenkins",30,26,0.537
+"Jenkins",30,27,0.472
+"Jenkins",30,28,0.644
+"Jenkins",30,29,0.508
+"Jenkins",30,30,0.431
+"Jenkins",30,31,0.662
+"Jenkins",31,0,0.508
+"Jenkins",31,1,0.517
+"Jenkins",31,2,0.444
+"Jenkins",31,3,0.681
+"Jenkins",31,4,0.517
+"Jenkins",31,5,0.486
+"Jenkins",31,6,0.579
+"Jenkins",31,7,0.52
+"Jenkins",31,8,0.528
+"Jenkins",31,9,0.569
+"Jenkins",31,10,0.508
+"Jenkins",31,11,0.486
+"Jenkins",31,12,0.5
+"Jenkins",31,13,0.412
+"Jenkins",31,14,0.675
+"Jenkins",31,15,0.502
+"Jenkins",31,16,0.511
+"Jenkins",31,17,0.504
+"Jenkins",31,18,0.5
+"Jenkins",31,19,0.513
+"Jenkins",31,20,0.493
+"Jenkins",31,21,0.496
+"Jenkins",31,22,0.484
+"Jenkins",31,23,0.516
+"Jenkins",31,24,0.551
+"Jenkins",31,25,0.467
+"Jenkins",31,26,0.49
+"Jenkins",31,27,0.508
+"Jenkins",31,28,0.467
+"Jenkins",31,29,0.628
+"Jenkins",31,30,0.483
+"Jenkins",31,31,0.428
+"MurmurHash3",0,0,0.492
+"MurmurHash3",0,1,0.486
+"MurmurHash3",0,2,0.492
+"MurmurHash3",0,3,0.517
+"MurmurHash3",0,4,0.506
+"MurmurHash3",0,5,0.504
+"MurmurHash3",0,6,0.486
+"MurmurHash3",0,7,0.51
+"MurmurHash3",0,8,0.514
+"MurmurHash3",0,9,0.518
+"MurmurHash3",0,10,0.521
+"MurmurHash3",0,11,0.499
+"MurmurHash3",0,12,0.467
+"MurmurHash3",0,13,0.489
+"MurmurHash3",0,14,0.504
+"MurmurHash3",0,15,0.504
+"MurmurHash3",0,16,0.503
+"MurmurHash3",0,17,0.513
+"MurmurHash3",0,18,0.478
+"MurmurHash3",0,19,0.508
+"MurmurHash3",0,20,0.514
+"MurmurHash3",0,21,0.496
+"MurmurHash3",0,22,0.505
+"MurmurHash3",0,23,0.493
+"MurmurHash3",0,24,0.486
+"MurmurHash3",0,25,0.492
+"MurmurHash3",0,26,0.487
+"MurmurHash3",0,27,0.485
+"MurmurHash3",0,28,0.532
+"MurmurHash3",0,29,0.497
+"MurmurHash3",0,30,0.503
+"MurmurHash3",0,31,0.51
+"MurmurHash3",1,0,0.498
+"MurmurHash3",1,1,0.503
+"MurmurHash3",1,2,0.511
+"MurmurHash3",1,3,0.499
+"MurmurHash3",1,4,0.495
+"MurmurHash3",1,5,0.512
+"MurmurHash3",1,6,0.515
+"MurmurHash3",1,7,0.5
+"MurmurHash3",1,8,0.506
+"MurmurHash3",1,9,0.478
+"MurmurHash3",1,10,0.491
+"MurmurHash3",1,11,0.49
+"MurmurHash3",1,12,0.498
+"MurmurHash3",1,13,0.502
+"MurmurHash3",1,14,0.505
+"MurmurHash3",1,15,0.498
+"MurmurHash3",1,16,0.491
+"MurmurHash3",1,17,0.49
+"MurmurHash3",1,18,0.494
+"MurmurHash3",1,19,0.479
+"MurmurHash3",1,20,0.496
+"MurmurHash3",1,21,0.517
+"MurmurHash3",1,22,0.475
+"MurmurHash3",1,23,0.506
+"MurmurHash3",1,24,0.5
+"MurmurHash3",1,25,0.526
+"MurmurHash3",1,26,0.518
+"MurmurHash3",1,27,0.482
+"MurmurHash3",1,28,0.51
+"MurmurHash3",1,29,0.507
+"MurmurHash3",1,30,0.497
+"MurmurHash3",1,31,0.467
+"MurmurHash3",2,0,0.512
+"MurmurHash3",2,1,0.519
+"MurmurHash3",2,2,0.488
+"MurmurHash3",2,3,0.519
+"MurmurHash3",2,4,0.501
+"MurmurHash3",2,5,0.499
+"MurmurHash3",2,6,0.508
+"MurmurHash3",2,7,0.505
+"MurmurHash3",2,8,0.526
+"MurmurHash3",2,9,0.508
+"MurmurHash3",2,10,0.506
+"MurmurHash3",2,11,0.505
+"MurmurHash3",2,12,0.496
+"MurmurHash3",2,13,0.502
+"MurmurHash3",2,14,0.488
+"MurmurHash3",2,15,0.519
+"MurmurHash3",2,16,0.495
+"MurmurHash3",2,17,0.506
+"MurmurHash3",2,18,0.481
+"MurmurHash3",2,19,0.467
+"MurmurHash3",2,20,0.485
+"MurmurHash3",2,21,0.506
+"MurmurHash3",2,22,0.498
+"MurmurHash3",2,23,0.509
+"MurmurHash3",2,24,0.508
+"MurmurHash3",2,25,0.495
+"MurmurHash3",2,26,0.467
+"MurmurHash3",2,27,0.483
+"MurmurHash3",2,28,0.488
+"MurmurHash3",2,29,0.519
+"MurmurHash3",2,30,0.474
+"MurmurHash3",2,31,0.522
+"MurmurHash3",3,0,0.524
+"MurmurHash3",3,1,0.501
+"MurmurHash3",3,2,0.525
+"MurmurHash3",3,3,0.472
+"MurmurHash3",3,4,0.495
+"MurmurHash3",3,5,0.493
+"MurmurHash3",3,6,0.512
+"MurmurHash3",3,7,0.514
+"MurmurHash3",3,8,0.501
+"MurmurHash3",3,9,0.499
+"MurmurHash3",3,10,0.485
+"MurmurHash3",3,11,0.431
+"MurmurHash3",3,12,0.498
+"MurmurHash3",3,13,0.506
+"MurmurHash3",3,14,0.5
+"MurmurHash3",3,15,0.525
+"MurmurHash3",3,16,0.469
+"MurmurHash3",3,17,0.483
+"MurmurHash3",3,18,0.49
+"MurmurHash3",3,19,0.49
+"MurmurHash3",3,20,0.481
+"MurmurHash3",3,21,0.515
+"MurmurHash3",3,22,0.499
+"MurmurHash3",3,23,0.464
+"MurmurHash3",3,24,0.482
+"MurmurHash3",3,25,0.479
+"MurmurHash3",3,26,0.502
+"MurmurHash3",3,27,0.477
+"MurmurHash3",3,28,0.468
+"MurmurHash3",3,29,0.502
+"MurmurHash3",3,30,0.519
+"MurmurHash3",3,31,0.495
+"MurmurHash3",4,0,0.534
+"MurmurHash3",4,1,0.489
+"MurmurHash3",4,2,0.511
+"MurmurHash3",4,3,0.485
+"MurmurHash3",4,4,0.503
+"MurmurHash3",4,5,0.496
+"MurmurHash3",4,6,0.511
+"MurmurHash3",4,7,0.48
+"MurmurHash3",4,8,0.489
+"MurmurHash3",4,9,0.489
+"MurmurHash3",4,10,0.524
+"MurmurHash3",4,11,0.507
+"MurmurHash3",4,12,0.528
+"MurmurHash3",4,13,0.505
+"MurmurHash3",4,14,0.492
+"MurmurHash3",4,15,0.489
+"MurmurHash3",4,16,0.502
+"MurmurHash3",4,17,0.496
+"MurmurHash3",4,18,0.523
+"MurmurHash3",4,19,0.488
+"MurmurHash3",4,20,0.502
+"MurmurHash3",4,21,0.506
+"MurmurHash3",4,22,0.499
+"MurmurHash3",4,23,0.51
+"MurmurHash3",4,24,0.503
+"MurmurHash3",4,25,0.507
+"MurmurHash3",4,26,0.476
+"MurmurHash3",4,27,0.465
+"MurmurHash3",4,28,0.491
+"MurmurHash3",4,29,0.498
+"MurmurHash3",4,30,0.502
+"MurmurHash3",4,31,0.478
+"MurmurHash3",5,0,0.502
+"MurmurHash3",5,1,0.497
+"MurmurHash3",5,2,0.505
+"MurmurHash3",5,3,0.512
+"MurmurHash3",5,4,0.534
+"MurmurHash3",5,5,0.532
+"MurmurHash3",5,6,0.488
+"MurmurHash3",5,7,0.509
+"MurmurHash3",5,8,0.493
+"MurmurHash3",5,9,0.49
+"MurmurHash3",5,10,0.493
+"MurmurHash3",5,11,0.495
+"MurmurHash3",5,12,0.483
+"MurmurHash3",5,13,0.522
+"MurmurHash3",5,14,0.485
+"MurmurHash3",5,15,0.516
+"MurmurHash3",5,16,0.521
+"MurmurHash3",5,17,0.5
+"MurmurHash3",5,18,0.506
+"MurmurHash3",5,19,0.483
+"MurmurHash3",5,20,0.471
+"MurmurHash3",5,21,0.503
+"MurmurHash3",5,22,0.477
+"MurmurHash3",5,23,0.52
+"MurmurHash3",5,24,0.482
+"MurmurHash3",5,25,0.491
+"MurmurHash3",5,26,0.514
+"MurmurHash3",5,27,0.506
+"MurmurHash3",5,28,0.505
+"MurmurHash3",5,29,0.507
+"MurmurHash3",5,30,0.472
+"MurmurHash3",5,31,0.48
+"MurmurHash3",6,0,0.478
+"MurmurHash3",6,1,0.505
+"MurmurHash3",6,2,0.531
+"MurmurHash3",6,3,0.494
+"MurmurHash3",6,4,0.485
+"MurmurHash3",6,5,0.514
+"MurmurHash3",6,6,0.54
+"MurmurHash3",6,7,0.495
+"MurmurHash3",6,8,0.493
+"MurmurHash3",6,9,0.491
+"MurmurHash3",6,10,0.52
+"MurmurHash3",6,11,0.517
+"MurmurHash3",6,12,0.498
+"MurmurHash3",6,13,0.5
+"MurmurHash3",6,14,0.496
+"MurmurHash3",6,15,0.513
+"MurmurHash3",6,16,0.476
+"MurmurHash3",6,17,0.519
+"MurmurHash3",6,18,0.503
+"MurmurHash3",6,19,0.497
+"MurmurHash3",6,20,0.521
+"MurmurHash3",6,21,0.497
+"MurmurHash3",6,22,0.493
+"MurmurHash3",6,23,0.479
+"MurmurHash3",6,24,0.509
+"MurmurHash3",6,25,0.505
+"MurmurHash3",6,26,0.494
+"MurmurHash3",6,27,0.495
+"MurmurHash3",6,28,0.502
+"MurmurHash3",6,29,0.508
+"MurmurHash3",6,30,0.481
+"MurmurHash3",6,31,0.492
+"MurmurHash3",7,0,0.483
+"MurmurHash3",7,1,0.501
+"MurmurHash3",7,2,0.496
+"MurmurHash3",7,3,0.479
+"MurmurHash3",7,4,0.511
+"MurmurHash3",7,5,0.497
+"MurmurHash3",7,6,0.512
+"MurmurHash3",7,7,0.516
+"MurmurHash3",7,8,0.501
+"MurmurHash3",7,9,0.514
+"MurmurHash3",7,10,0.491
+"MurmurHash3",7,11,0.492
+"MurmurHash3",7,12,0.505
+"MurmurHash3",7,13,0.483
+"MurmurHash3",7,14,0.498
+"MurmurHash3",7,15,0.497
+"MurmurHash3",7,16,0.495
+"MurmurHash3",7,17,0.511
+"MurmurHash3",7,18,0.49
+"MurmurHash3",7,19,0.495
+"MurmurHash3",7,20,0.503
+"MurmurHash3",7,21,0.464
+"MurmurHash3",7,22,0.489
+"MurmurHash3",7,23,0.519
+"MurmurHash3",7,24,0.495
+"MurmurHash3",7,25,0.512
+"MurmurHash3",7,26,0.471
+"MurmurHash3",7,27,0.467
+"MurmurHash3",7,28,0.499
+"MurmurHash3",7,29,0.49
+"MurmurHash3",7,30,0.478
+"MurmurHash3",7,31,0.502
+"MurmurHash3",8,0,0.548
+"MurmurHash3",8,1,0.521
+"MurmurHash3",8,2,0.489
+"MurmurHash3",8,3,0.51
+"MurmurHash3",8,4,0.489
+"MurmurHash3",8,5,0.477
+"MurmurHash3",8,6,0.489
+"MurmurHash3",8,7,0.488
+"MurmurHash3",8,8,0.519
+"MurmurHash3",8,9,0.499
+"MurmurHash3",8,10,0.493
+"MurmurHash3",8,11,0.493
+"MurmurHash3",8,12,0.501
+"MurmurHash3",8,13,0.505
+"MurmurHash3",8,14,0.521
+"MurmurHash3",8,15,0.475
+"MurmurHash3",8,16,0.505
+"MurmurHash3",8,17,0.524
+"MurmurHash3",8,18,0.467
+"MurmurHash3",8,19,0.483
+"MurmurHash3",8,20,0.49
+"MurmurHash3",8,21,0.482
+"MurmurHash3",8,22,0.509
+"MurmurHash3",8,23,0.492
+"MurmurHash3",8,24,0.492
+"MurmurHash3",8,25,0.49
+"MurmurHash3",8,26,0.518
+"MurmurHash3",8,27,0.489
+"MurmurHash3",8,28,0.495
+"MurmurHash3",8,29,0.525
+"MurmurHash3",8,30,0.477
+"MurmurHash3",8,31,0.491
+"MurmurHash3",9,0,0.529
+"MurmurHash3",9,1,0.461
+"MurmurHash3",9,2,0.484
+"MurmurHash3",9,3,0.486
+"MurmurHash3",9,4,0.512
+"MurmurHash3",9,5,0.497
+"MurmurHash3",9,6,0.496
+"MurmurHash3",9,7,0.498
+"MurmurHash3",9,8,0.509
+"MurmurHash3",9,9,0.482
+"MurmurHash3",9,10,0.511
+"MurmurHash3",9,11,0.505
+"MurmurHash3",9,12,0.512
+"MurmurHash3",9,13,0.502
+"MurmurHash3",9,14,0.491
+"MurmurHash3",9,15,0.51
+"MurmurHash3",9,16,0.504
+"MurmurHash3",9,17,0.508
+"MurmurHash3",9,18,0.502
+"MurmurHash3",9,19,0.481
+"MurmurHash3",9,20,0.501
+"MurmurHash3",9,21,0.487
+"MurmurHash3",9,22,0.487
+"MurmurHash3",9,23,0.532
+"MurmurHash3",9,24,0.5
+"MurmurHash3",9,25,0.526
+"MurmurHash3",9,26,0.477
+"MurmurHash3",9,27,0.483
+"MurmurHash3",9,28,0.491
+"MurmurHash3",9,29,0.508
+"MurmurHash3",9,30,0.499
+"MurmurHash3",9,31,0.487
+"MurmurHash3",10,0,0.496
+"MurmurHash3",10,1,0.508
+"MurmurHash3",10,2,0.491
+"MurmurHash3",10,3,0.52
+"MurmurHash3",10,4,0.5
+"MurmurHash3",10,5,0.513
+"MurmurHash3",10,6,0.487
+"MurmurHash3",10,7,0.487
+"MurmurHash3",10,8,0.507
+"MurmurHash3",10,9,0.484
+"MurmurHash3",10,10,0.48
+"MurmurHash3",10,11,0.48
+"MurmurHash3",10,12,0.494
+"MurmurHash3",10,13,0.505
+"MurmurHash3",10,14,0.489
+"MurmurHash3",10,15,0.499
+"MurmurHash3",10,16,0.513
+"MurmurHash3",10,17,0.499
+"MurmurHash3",10,18,0.52
+"MurmurHash3",10,19,0.514
+"MurmurHash3",10,20,0.52
+"MurmurHash3",10,21,0.511
+"MurmurHash3",10,22,0.509
+"MurmurHash3",10,23,0.515
+"MurmurHash3",10,24,0.497
+"MurmurHash3",10,25,0.498
+"MurmurHash3",10,26,0.507
+"MurmurHash3",10,27,0.532
+"MurmurHash3",10,28,0.525
+"MurmurHash3",10,29,0.49
+"MurmurHash3",10,30,0.494
+"MurmurHash3",10,31,0.5
+"MurmurHash3",11,0,0.492
+"MurmurHash3",11,1,0.505
+"MurmurHash3",11,2,0.508
+"MurmurHash3",11,3,0.46
+"MurmurHash3",11,4,0.499
+"MurmurHash3",11,5,0.513
+"MurmurHash3",11,6,0.496
+"MurmurHash3",11,7,0.51
+"MurmurHash3",11,8,0.486
+"MurmurHash3",11,9,0.513
+"MurmurHash3",11,10,0.491
+"MurmurHash3",11,11,0.504
+"MurmurHash3",11,12,0.466
+"MurmurHash3",11,13,0.477
+"MurmurHash3",11,14,0.508
+"MurmurHash3",11,15,0.49
+"MurmurHash3",11,16,0.487
+"MurmurHash3",11,17,0.489
+"MurmurHash3",11,18,0.497
+"MurmurHash3",11,19,0.52
+"MurmurHash3",11,20,0.499
+"MurmurHash3",11,21,0.51
+"MurmurHash3",11,22,0.515
+"MurmurHash3",11,23,0.475
+"MurmurHash3",11,24,0.485
+"MurmurHash3",11,25,0.485
+"MurmurHash3",11,26,0.475
+"MurmurHash3",11,27,0.522
+"MurmurHash3",11,28,0.473
+"MurmurHash3",11,29,0.52
+"MurmurHash3",11,30,0.498
+"MurmurHash3",11,31,0.515
+"MurmurHash3",12,0,0.507
+"MurmurHash3",12,1,0.474
+"MurmurHash3",12,2,0.476
+"MurmurHash3",12,3,0.492
+"MurmurHash3",12,4,0.485
+"MurmurHash3",12,5,0.507
+"MurmurHash3",12,6,0.518
+"MurmurHash3",12,7,0.489
+"MurmurHash3",12,8,0.512
+"MurmurHash3",12,9,0.507
+"MurmurHash3",12,10,0.507
+"MurmurHash3",12,11,0.507
+"MurmurHash3",12,12,0.529
+"MurmurHash3",12,13,0.489
+"MurmurHash3",12,14,0.481
+"MurmurHash3",12,15,0.487
+"MurmurHash3",12,16,0.506
+"MurmurHash3",12,17,0.473
+"MurmurHash3",12,18,0.494
+"MurmurHash3",12,19,0.5
+"MurmurHash3",12,20,0.501
+"MurmurHash3",12,21,0.521
+"MurmurHash3",12,22,0.491
+"MurmurHash3",12,23,0.476
+"MurmurHash3",12,24,0.483
+"MurmurHash3",12,25,0.487
+"MurmurHash3",12,26,0.511
+"MurmurHash3",12,27,0.53
+"MurmurHash3",12,28,0.503
+"MurmurHash3",12,29,0.497
+"MurmurHash3",12,30,0.514
+"MurmurHash3",12,31,0.471
+"MurmurHash3",13,0,0.499
+"MurmurHash3",13,1,0.486
+"MurmurHash3",13,2,0.503
+"MurmurHash3",13,3,0.467
+"MurmurHash3",13,4,0.523
+"MurmurHash3",13,5,0.51
+"MurmurHash3",13,6,0.531
+"MurmurHash3",13,7,0.51
+"MurmurHash3",13,8,0.509
+"MurmurHash3",13,9,0.518
+"MurmurHash3",13,10,0.508
+"MurmurHash3",13,11,0.47
+"MurmurHash3",13,12,0.506
+"MurmurHash3",13,13,0.5
+"MurmurHash3",13,14,0.475
+"MurmurHash3",13,15,0.485
+"MurmurHash3",13,16,0.492
+"MurmurHash3",13,17,0.507
+"MurmurHash3",13,18,0.508
+"MurmurHash3",13,19,0.511
+"MurmurHash3",13,20,0.513
+"MurmurHash3",13,21,0.498
+"MurmurHash3",13,22,0.538
+"MurmurHash3",13,23,0.498
+"MurmurHash3",13,24,0.5
+"MurmurHash3",13,25,0.49
+"MurmurHash3",13,26,0.503
+"MurmurHash3",13,27,0.512
+"MurmurHash3",13,28,0.501
+"MurmurHash3",13,29,0.505
+"MurmurHash3",13,30,0.521
+"MurmurHash3",13,31,0.504
+"MurmurHash3",14,0,0.48
+"MurmurHash3",14,1,0.477
+"MurmurHash3",14,2,0.508
+"MurmurHash3",14,3,0.519
+"MurmurHash3",14,4,0.486
+"MurmurHash3",14,5,0.513
+"MurmurHash3",14,6,0.5
+"MurmurHash3",14,7,0.508
+"MurmurHash3",14,8,0.511
+"MurmurHash3",14,9,0.496
+"MurmurHash3",14,10,0.485
+"MurmurHash3",14,11,0.465
+"MurmurHash3",14,12,0.49
+"MurmurHash3",14,13,0.477
+"MurmurHash3",14,14,0.515
+"MurmurHash3",14,15,0.494
+"MurmurHash3",14,16,0.515
+"MurmurHash3",14,17,0.488
+"MurmurHash3",14,18,0.499
+"MurmurHash3",14,19,0.477
+"MurmurHash3",14,20,0.517
+"MurmurHash3",14,21,0.523
+"MurmurHash3",14,22,0.49
+"MurmurHash3",14,23,0.493
+"MurmurHash3",14,24,0.505
+"MurmurHash3",14,25,0.515
+"MurmurHash3",14,26,0.493
+"MurmurHash3",14,27,0.491
+"MurmurHash3",14,28,0.501
+"MurmurHash3",14,29,0.5
+"MurmurHash3",14,30,0.506
+"MurmurHash3",14,31,0.471
+"MurmurHash3",15,0,0.524
+"MurmurHash3",15,1,0.49
+"MurmurHash3",15,2,0.464
+"MurmurHash3",15,3,0.522
+"MurmurHash3",15,4,0.501
+"MurmurHash3",15,5,0.517
+"MurmurHash3",15,6,0.495
+"MurmurHash3",15,7,0.522
+"MurmurHash3",15,8,0.52
+"MurmurHash3",15,9,0.507
+"MurmurHash3",15,10,0.506
+"MurmurHash3",15,11,0.528
+"MurmurHash3",15,12,0.505
+"MurmurHash3",15,13,0.512
+"MurmurHash3",15,14,0.526
+"MurmurHash3",15,15,0.499
+"MurmurHash3",15,16,0.506
+"MurmurHash3",15,17,0.515
+"MurmurHash3",15,18,0.498
+"MurmurHash3",15,19,0.499
+"MurmurHash3",15,20,0.489
+"MurmurHash3",15,21,0.49
+"MurmurHash3",15,22,0.479
+"MurmurHash3",15,23,0.497
+"MurmurHash3",15,24,0.483
+"MurmurHash3",15,25,0.483
+"MurmurHash3",15,26,0.508
+"MurmurHash3",15,27,0.509
+"MurmurHash3",15,28,0.493
+"MurmurHash3",15,29,0.523
+"MurmurHash3",15,30,0.507
+"MurmurHash3",15,31,0.475
+"MurmurHash3",16,0,0.498
+"MurmurHash3",16,1,0.512
+"MurmurHash3",16,2,0.488
+"MurmurHash3",16,3,0.515
+"MurmurHash3",16,4,0.505
+"MurmurHash3",16,5,0.529
+"MurmurHash3",16,6,0.469
+"MurmurHash3",16,7,0.493
+"MurmurHash3",16,8,0.514
+"MurmurHash3",16,9,0.484
+"MurmurHash3",16,10,0.522
+"MurmurHash3",16,11,0.469
+"MurmurHash3",16,12,0.506
+"MurmurHash3",16,13,0.484
+"MurmurHash3",16,14,0.492
+"MurmurHash3",16,15,0.545
+"MurmurHash3",16,16,0.507
+"MurmurHash3",16,17,0.493
+"MurmurHash3",16,18,0.494
+"MurmurHash3",16,19,0.496
+"MurmurHash3",16,20,0.515
+"MurmurHash3",16,21,0.487
+"MurmurHash3",16,22,0.513
+"MurmurHash3",16,23,0.504
+"MurmurHash3",16,24,0.496
+"MurmurHash3",16,25,0.505
+"MurmurHash3",16,26,0.49
+"MurmurHash3",16,27,0.493
+"MurmurHash3",16,28,0.52
+"MurmurHash3",16,29,0.478
+"MurmurHash3",16,30,0.503
+"MurmurHash3",16,31,0.506
+"MurmurHash3",17,0,0.503
+"MurmurHash3",17,1,0.528
+"MurmurHash3",17,2,0.48
+"MurmurHash3",17,3,0.49
+"MurmurHash3",17,4,0.53
+"MurmurHash3",17,5,0.504
+"MurmurHash3",17,6,0.505
+"MurmurHash3",17,7,0.497
+"MurmurHash3",17,8,0.529
+"MurmurHash3",17,9,0.521
+"MurmurHash3",17,10,0.484
+"MurmurHash3",17,11,0.484
+"MurmurHash3",17,12,0.475
+"MurmurHash3",17,13,0.486
+"MurmurHash3",17,14,0.501
+"MurmurHash3",17,15,0.515
+"MurmurHash3",17,16,0.498
+"MurmurHash3",17,17,0.471
+"MurmurHash3",17,18,0.495
+"MurmurHash3",17,19,0.494
+"MurmurHash3",17,20,0.507
+"MurmurHash3",17,21,0.487
+"MurmurHash3",17,22,0.504
+"MurmurHash3",17,23,0.528
+"MurmurHash3",17,24,0.499
+"MurmurHash3",17,25,0.49
+"MurmurHash3",17,26,0.492
+"MurmurHash3",17,27,0.486
+"MurmurHash3",17,28,0.502
+"MurmurHash3",17,29,0.526
+"MurmurHash3",17,30,0.481
+"MurmurHash3",17,31,0.5
+"MurmurHash3",18,0,0.543
+"MurmurHash3",18,1,0.491
+"MurmurHash3",18,2,0.506
+"MurmurHash3",18,3,0.501
+"MurmurHash3",18,4,0.544
+"MurmurHash3",18,5,0.496
+"MurmurHash3",18,6,0.497
+"MurmurHash3",18,7,0.469
+"MurmurHash3",18,8,0.503
+"MurmurHash3",18,9,0.528
+"MurmurHash3",18,10,0.499
+"MurmurHash3",18,11,0.51
+"MurmurHash3",18,12,0.519
+"MurmurHash3",18,13,0.513
+"MurmurHash3",18,14,0.508
+"MurmurHash3",18,15,0.51
+"MurmurHash3",18,16,0.521
+"MurmurHash3",18,17,0.5
+"MurmurHash3",18,18,0.491
+"MurmurHash3",18,19,0.491
+"MurmurHash3",18,20,0.494
+"MurmurHash3",18,21,0.521
+"MurmurHash3",18,22,0.477
+"MurmurHash3",18,23,0.507
+"MurmurHash3",18,24,0.518
+"MurmurHash3",18,25,0.492
+"MurmurHash3",18,26,0.499
+"MurmurHash3",18,27,0.487
+"MurmurHash3",18,28,0.512
+"MurmurHash3",18,29,0.509
+"MurmurHash3",18,30,0.508
+"MurmurHash3",18,31,0.511
+"MurmurHash3",19,0,0.488
+"MurmurHash3",19,1,0.489
+"MurmurHash3",19,2,0.494
+"MurmurHash3",19,3,0.461
+"MurmurHash3",19,4,0.483
+"MurmurHash3",19,5,0.525
+"MurmurHash3",19,6,0.49
+"MurmurHash3",19,7,0.49
+"MurmurHash3",19,8,0.491
+"MurmurHash3",19,9,0.514
+"MurmurHash3",19,10,0.501
+"MurmurHash3",19,11,0.478
+"MurmurHash3",19,12,0.476
+"MurmurHash3",19,13,0.493
+"MurmurHash3",19,14,0.498
+"MurmurHash3",19,15,0.496
+"MurmurHash3",19,16,0.533
+"MurmurHash3",19,17,0.511
+"MurmurHash3",19,18,0.485
+"MurmurHash3",19,19,0.506
+"MurmurHash3",19,20,0.506
+"MurmurHash3",19,21,0.488
+"MurmurHash3",19,22,0.496
+"MurmurHash3",19,23,0.486
+"MurmurHash3",19,24,0.533
+"MurmurHash3",19,25,0.496
+"MurmurHash3",19,26,0.486
+"MurmurHash3",19,27,0.495
+"MurmurHash3",19,28,0.488
+"MurmurHash3",19,29,0.523
+"MurmurHash3",19,30,0.474
+"MurmurHash3",19,31,0.526
+"MurmurHash3",20,0,0.493
+"MurmurHash3",20,1,0.519
+"MurmurHash3",20,2,0.517
+"MurmurHash3",20,3,0.515
+"MurmurHash3",20,4,0.522
+"MurmurHash3",20,5,0.498
+"MurmurHash3",20,6,0.499
+"MurmurHash3",20,7,0.494
+"MurmurHash3",20,8,0.514
+"MurmurHash3",20,9,0.499
+"MurmurHash3",20,10,0.518
+"MurmurHash3",20,11,0.513
+"MurmurHash3",20,12,0.526
+"MurmurHash3",20,13,0.486
+"MurmurHash3",20,14,0.509
+"MurmurHash3",20,15,0.499
+"MurmurHash3",20,16,0.488
+"MurmurHash3",20,17,0.483
+"MurmurHash3",20,18,0.487
+"MurmurHash3",20,19,0.502
+"MurmurHash3",20,20,0.51
+"MurmurHash3",20,21,0.522
+"MurmurHash3",20,22,0.525
+"MurmurHash3",20,23,0.494
+"MurmurHash3",20,24,0.486
+"MurmurHash3",20,25,0.488
+"MurmurHash3",20,26,0.493
+"MurmurHash3",20,27,0.491
+"MurmurHash3",20,28,0.512
+"MurmurHash3",20,29,0.489
+"MurmurHash3",20,30,0.517
+"MurmurHash3",20,31,0.483
+"MurmurHash3",21,0,0.506
+"MurmurHash3",21,1,0.509
+"MurmurHash3",21,2,0.49
+"MurmurHash3",21,3,0.479
+"MurmurHash3",21,4,0.509
+"MurmurHash3",21,5,0.498
+"MurmurHash3",21,6,0.491
+"MurmurHash3",21,7,0.498
+"MurmurHash3",21,8,0.487
+"MurmurHash3",21,9,0.495
+"MurmurHash3",21,10,0.509
+"MurmurHash3",21,11,0.49
+"MurmurHash3",21,12,0.478
+"MurmurHash3",21,13,0.519
+"MurmurHash3",21,14,0.497
+"MurmurHash3",21,15,0.495
+"MurmurHash3",21,16,0.478
+"MurmurHash3",21,17,0.485
+"MurmurHash3",21,18,0.508
+"MurmurHash3",21,19,0.483
+"MurmurHash3",21,20,0.509
+"MurmurHash3",21,21,0.514
+"MurmurHash3",21,22,0.488
+"MurmurHash3",21,23,0.523
+"MurmurHash3",21,24,0.505
+"MurmurHash3",21,25,0.481
+"MurmurHash3",21,26,0.478
+"MurmurHash3",21,27,0.507
+"MurmurHash3",21,28,0.516
+"MurmurHash3",21,29,0.498
+"MurmurHash3",21,30,0.464
+"MurmurHash3",21,31,0.5
+"MurmurHash3",22,0,0.489
+"MurmurHash3",22,1,0.511
+"MurmurHash3",22,2,0.5
+"MurmurHash3",22,3,0.516
+"MurmurHash3",22,4,0.487
+"MurmurHash3",22,5,0.498
+"MurmurHash3",22,6,0.489
+"MurmurHash3",22,7,0.477
+"MurmurHash3",22,8,0.533
+"MurmurHash3",22,9,0.516
+"MurmurHash3",22,10,0.552
+"MurmurHash3",22,11,0.472
+"MurmurHash3",22,12,0.486
+"MurmurHash3",22,13,0.502
+"MurmurHash3",22,14,0.503
+"MurmurHash3",22,15,0.478
+"MurmurHash3",22,16,0.48
+"MurmurHash3",22,17,0.518
+"MurmurHash3",22,18,0.516
+"MurmurHash3",22,19,0.494
+"MurmurHash3",22,20,0.488
+"MurmurHash3",22,21,0.504
+"MurmurHash3",22,22,0.509
+"MurmurHash3",22,23,0.498
+"MurmurHash3",22,24,0.506
+"MurmurHash3",22,25,0.503
+"MurmurHash3",22,26,0.525
+"MurmurHash3",22,27,0.511
+"MurmurHash3",22,28,0.506
+"MurmurHash3",22,29,0.505
+"MurmurHash3",22,30,0.495
+"MurmurHash3",22,31,0.506
+"MurmurHash3",23,0,0.486
+"MurmurHash3",23,1,0.509
+"MurmurHash3",23,2,0.504
+"MurmurHash3",23,3,0.51
+"MurmurHash3",23,4,0.504
+"MurmurHash3",23,5,0.513
+"MurmurHash3",23,6,0.519
+"MurmurHash3",23,7,0.488
+"MurmurHash3",23,8,0.499
+"MurmurHash3",23,9,0.481
+"MurmurHash3",23,10,0.483
+"MurmurHash3",23,11,0.465
+"MurmurHash3",23,12,0.489
+"MurmurHash3",23,13,0.517
+"MurmurHash3",23,14,0.489
+"MurmurHash3",23,15,0.502
+"MurmurHash3",23,16,0.53
+"MurmurHash3",23,17,0.514
+"MurmurHash3",23,18,0.503
+"MurmurHash3",23,19,0.515
+"MurmurHash3",23,20,0.526
+"MurmurHash3",23,21,0.482
+"MurmurHash3",23,22,0.46
+"MurmurHash3",23,23,0.482
+"MurmurHash3",23,24,0.502
+"MurmurHash3",23,25,0.544
+"MurmurHash3",23,26,0.535
+"MurmurHash3",23,27,0.537
+"MurmurHash3",23,28,0.493
+"MurmurHash3",23,29,0.508
+"MurmurHash3",23,30,0.532
+"MurmurHash3",23,31,0.479
+"MurmurHash3",24,0,0.524
+"MurmurHash3",24,1,0.481
+"MurmurHash3",24,2,0.491
+"MurmurHash3",24,3,0.505
+"MurmurHash3",24,4,0.507
+"MurmurHash3",24,5,0.516
+"MurmurHash3",24,6,0.519
+"MurmurHash3",24,7,0.497
+"MurmurHash3",24,8,0.48
+"MurmurHash3",24,9,0.502
+"MurmurHash3",24,10,0.518
+"MurmurHash3",24,11,0.488
+"MurmurHash3",24,12,0.503
+"MurmurHash3",24,13,0.503
+"MurmurHash3",24,14,0.483
+"MurmurHash3",24,15,0.493
+"MurmurHash3",24,16,0.522
+"MurmurHash3",24,17,0.486
+"MurmurHash3",24,18,0.514
+"MurmurHash3",24,19,0.513
+"MurmurHash3",24,20,0.491
+"MurmurHash3",24,21,0.506
+"MurmurHash3",24,22,0.483
+"MurmurHash3",24,23,0.524
+"MurmurHash3",24,24,0.484
+"MurmurHash3",24,25,0.503
+"MurmurHash3",24,26,0.51
+"MurmurHash3",24,27,0.482
+"MurmurHash3",24,28,0.517
+"MurmurHash3",24,29,0.5
+"MurmurHash3",24,30,0.496
+"MurmurHash3",24,31,0.48
+"MurmurHash3",25,0,0.494
+"MurmurHash3",25,1,0.494
+"MurmurHash3",25,2,0.515
+"MurmurHash3",25,3,0.516
+"MurmurHash3",25,4,0.498
+"MurmurHash3",25,5,0.499
+"MurmurHash3",25,6,0.518
+"MurmurHash3",25,7,0.52
+"MurmurHash3",25,8,0.5
+"MurmurHash3",25,9,0.479
+"MurmurHash3",25,10,0.508
+"MurmurHash3",25,11,0.517
+"MurmurHash3",25,12,0.497
+"MurmurHash3",25,13,0.509
+"MurmurHash3",25,14,0.51
+"MurmurHash3",25,15,0.494
+"MurmurHash3",25,16,0.517
+"MurmurHash3",25,17,0.5
+"MurmurHash3",25,18,0.482
+"MurmurHash3",25,19,0.501
+"MurmurHash3",25,20,0.518
+"MurmurHash3",25,21,0.485
+"MurmurHash3",25,22,0.492
+"MurmurHash3",25,23,0.514
+"MurmurHash3",25,24,0.486
+"MurmurHash3",25,25,0.506
+"MurmurHash3",25,26,0.509
+"MurmurHash3",25,27,0.464
+"MurmurHash3",25,28,0.528
+"MurmurHash3",25,29,0.508
+"MurmurHash3",25,30,0.503
+"MurmurHash3",25,31,0.501
+"MurmurHash3",26,0,0.481
+"MurmurHash3",26,1,0.493
+"MurmurHash3",26,2,0.502
+"MurmurHash3",26,3,0.497
+"MurmurHash3",26,4,0.481
+"MurmurHash3",26,5,0.464
+"MurmurHash3",26,6,0.496
+"MurmurHash3",26,7,0.498
+"MurmurHash3",26,8,0.505
+"MurmurHash3",26,9,0.507
+"MurmurHash3",26,10,0.523
+"MurmurHash3",26,11,0.501
+"MurmurHash3",26,12,0.479
+"MurmurHash3",26,13,0.514
+"MurmurHash3",26,14,0.486
+"MurmurHash3",26,15,0.488
+"MurmurHash3",26,16,0.522
+"MurmurHash3",26,17,0.49
+"MurmurHash3",26,18,0.523
+"MurmurHash3",26,19,0.508
+"MurmurHash3",26,20,0.517
+"MurmurHash3",26,21,0.483
+"MurmurHash3",26,22,0.491
+"MurmurHash3",26,23,0.527
+"MurmurHash3",26,24,0.518
+"MurmurHash3",26,25,0.499
+"MurmurHash3",26,26,0.486
+"MurmurHash3",26,27,0.499
+"MurmurHash3",26,28,0.536
+"MurmurHash3",26,29,0.521
+"MurmurHash3",26,30,0.501
+"MurmurHash3",26,31,0.515
+"MurmurHash3",27,0,0.523
+"MurmurHash3",27,1,0.513
+"MurmurHash3",27,2,0.48
+"MurmurHash3",27,3,0.524
+"MurmurHash3",27,4,0.515
+"MurmurHash3",27,5,0.481
+"MurmurHash3",27,6,0.502
+"MurmurHash3",27,7,0.509
+"MurmurHash3",27,8,0.505
+"MurmurHash3",27,9,0.486
+"MurmurHash3",27,10,0.514
+"MurmurHash3",27,11,0.516
+"MurmurHash3",27,12,0.491
+"MurmurHash3",27,13,0.488
+"MurmurHash3",27,14,0.488
+"MurmurHash3",27,15,0.478
+"MurmurHash3",27,16,0.493
+"MurmurHash3",27,17,0.522
+"MurmurHash3",27,18,0.499
+"MurmurHash3",27,19,0.481
+"MurmurHash3",27,20,0.498
+"MurmurHash3",27,21,0.499
+"MurmurHash3",27,22,0.487
+"MurmurHash3",27,23,0.527
+"MurmurHash3",27,24,0.506
+"MurmurHash3",27,25,0.482
+"MurmurHash3",27,26,0.507
+"MurmurHash3",27,27,0.504
+"MurmurHash3",27,28,0.489
+"MurmurHash3",27,29,0.506
+"MurmurHash3",27,30,0.501
+"MurmurHash3",27,31,0.511
+"MurmurHash3",28,0,0.498
+"MurmurHash3",28,1,0.447
+"MurmurHash3",28,2,0.513
+"MurmurHash3",28,3,0.513
+"MurmurHash3",28,4,0.502
+"MurmurHash3",28,5,0.491
+"MurmurHash3",28,6,0.495
+"MurmurHash3",28,7,0.527
+"MurmurHash3",28,8,0.497
+"MurmurHash3",28,9,0.515
+"MurmurHash3",28,10,0.474
+"MurmurHash3",28,11,0.478
+"MurmurHash3",28,12,0.486
+"MurmurHash3",28,13,0.492
+"MurmurHash3",28,14,0.509
+"MurmurHash3",28,15,0.493
+"MurmurHash3",28,16,0.502
+"MurmurHash3",28,17,0.504
+"MurmurHash3",28,18,0.507
+"MurmurHash3",28,19,0.54
+"MurmurHash3",28,20,0.502
+"MurmurHash3",28,21,0.513
+"MurmurHash3",28,22,0.481
+"MurmurHash3",28,23,0.489
+"MurmurHash3",28,24,0.507
+"MurmurHash3",28,25,0.513
+"MurmurHash3",28,26,0.478
+"MurmurHash3",28,27,0.502
+"MurmurHash3",28,28,0.496
+"MurmurHash3",28,29,0.484
+"MurmurHash3",28,30,0.477
+"MurmurHash3",28,31,0.5
+"MurmurHash3",29,0,0.503
+"MurmurHash3",29,1,0.49
+"MurmurHash3",29,2,0.497
+"MurmurHash3",29,3,0.49
+"MurmurHash3",29,4,0.477
+"MurmurHash3",29,5,0.514
+"MurmurHash3",29,6,0.519
+"MurmurHash3",29,7,0.49
+"MurmurHash3",29,8,0.474
+"MurmurHash3",29,9,0.5
+"MurmurHash3",29,10,0.504
+"MurmurHash3",29,11,0.508
+"MurmurHash3",29,12,0.454
+"MurmurHash3",29,13,0.481
+"MurmurHash3",29,14,0.505
+"MurmurHash3",29,15,0.508
+"MurmurHash3",29,16,0.513
+"MurmurHash3",29,17,0.484
+"MurmurHash3",29,18,0.475
+"MurmurHash3",29,19,0.51
+"MurmurHash3",29,20,0.497
+"MurmurHash3",29,21,0.506
+"MurmurHash3",29,22,0.484
+"MurmurHash3",29,23,0.494
+"MurmurHash3",29,24,0.51
+"MurmurHash3",29,25,0.511
+"MurmurHash3",29,26,0.48
+"MurmurHash3",29,27,0.468
+"MurmurHash3",29,28,0.51
+"MurmurHash3",29,29,0.498
+"MurmurHash3",29,30,0.509
+"MurmurHash3",29,31,0.486
+"MurmurHash3",30,0,0.505
+"MurmurHash3",30,1,0.491
+"MurmurHash3",30,2,0.49
+"MurmurHash3",30,3,0.5
+"MurmurHash3",30,4,0.488
+"MurmurHash3",30,5,0.533
+"MurmurHash3",30,6,0.526
+"MurmurHash3",30,7,0.515
+"MurmurHash3",30,8,0.498
+"MurmurHash3",30,9,0.54
+"MurmurHash3",30,10,0.462
+"MurmurHash3",30,11,0.489
+"MurmurHash3",30,12,0.497
+"MurmurHash3",30,13,0.514
+"MurmurHash3",30,14,0.478
+"MurmurHash3",30,15,0.512
+"MurmurHash3",30,16,0.495
+"MurmurHash3",30,17,0.506
+"MurmurHash3",30,18,0.499
+"MurmurHash3",30,19,0.494
+"MurmurHash3",30,20,0.496
+"MurmurHash3",30,21,0.475
+"MurmurHash3",30,22,0.487
+"MurmurHash3",30,23,0.48
+"MurmurHash3",30,24,0.501
+"MurmurHash3",30,25,0.502
+"MurmurHash3",30,26,0.493
+"MurmurHash3",30,27,0.538
+"MurmurHash3",30,28,0.513
+"MurmurHash3",30,29,0.495
+"MurmurHash3",30,30,0.511
+"MurmurHash3",30,31,0.476
+"MurmurHash3",31,0,0.515
+"MurmurHash3",31,1,0.502
+"MurmurHash3",31,2,0.48
+"MurmurHash3",31,3,0.483
+"MurmurHash3",31,4,0.487
+"MurmurHash3",31,5,0.519
+"MurmurHash3",31,6,0.477
+"MurmurHash3",31,7,0.486
+"MurmurHash3",31,8,0.487
+"MurmurHash3",31,9,0.508
+"MurmurHash3",31,10,0.529
+"MurmurHash3",31,11,0.491
+"MurmurHash3",31,12,0.517
+"MurmurHash3",31,13,0.507
+"MurmurHash3",31,14,0.488
+"MurmurHash3",31,15,0.498
+"MurmurHash3",31,16,0.493
+"MurmurHash3",31,17,0.509
+"MurmurHash3",31,18,0.507
+"MurmurHash3",31,19,0.492
+"MurmurHash3",31,20,0.493
+"MurmurHash3",31,21,0.48
+"MurmurHash3",31,22,0.479
+"MurmurHash3",31,23,0.499
+"MurmurHash3",31,24,0.531
+"MurmurHash3",31,25,0.51
+"MurmurHash3",31,26,0.489
+"MurmurHash3",31,27,0.499
+"MurmurHash3",31,28,0.518
+"MurmurHash3",31,29,0.488
+"MurmurHash3",31,30,0.488
+"MurmurHash3",31,31,0.511
+"Knuth (слайд 29)",0,0,1
+"Knuth (слайд 29)",0,1,0
+"Knuth (слайд 29)",0,2,0
+"Knuth (слайд 29)",0,3,0
+"Knuth (слайд 29)",0,4,1
+"Knuth (слайд 29)",0,5,0.5
+"Knuth (слайд 29)",0,6,0.749
+"Knuth (слайд 29)",0,7,0.622
+"Knuth (слайд 29)",0,8,0.312
+"Knuth (слайд 29)",0,9,0.843
+"Knuth (слайд 29)",0,10,0.417
+"Knuth (слайд 29)",0,11,0.792
+"Knuth (слайд 29)",0,12,0.401
+"Knuth (слайд 29)",0,13,0.191
+"Knuth (слайд 29)",0,14,0.106
+"Knuth (слайд 29)",0,15,0.953
+"Knuth (слайд 29)",0,16,0.512
+"Knuth (слайд 29)",0,17,0.269
+"Knuth (слайд 29)",0,18,0.135
+"Knuth (слайд 29)",0,19,0.941
+"Knuth (слайд 29)",0,20,0.575
+"Knuth (слайд 29)",0,21,0.28
+"Knuth (слайд 29)",0,22,0.848
+"Knuth (слайд 29)",0,23,0.415
+"Knuth (слайд 29)",0,24,0.198
+"Knuth (слайд 29)",0,25,0.9
+"Knuth (слайд 29)",0,26,0.457
+"Knuth (слайд 29)",0,27,0.221
+"Knuth (слайд 29)",0,28,0.116
+"Knuth (слайд 29)",0,29,0.94
+"Knuth (слайд 29)",0,30,0.464
+"Knuth (слайд 29)",0,31,0.773
+"Knuth (слайд 29)",1,0,0
+"Knuth (слайд 29)",1,1,1
+"Knuth (слайд 29)",1,2,0
+"Knuth (слайд 29)",1,3,0
+"Knuth (слайд 29)",1,4,0
+"Knuth (слайд 29)",1,5,1
+"Knuth (слайд 29)",1,6,0.5
+"Knuth (слайд 29)",1,7,0.75
+"Knuth (слайд 29)",1,8,0.625
+"Knuth (слайд 29)",1,9,0.314
+"Knuth (слайд 29)",1,10,0.844
+"Knuth (слайд 29)",1,11,0.422
+"Knuth (слайд 29)",1,12,0.796
+"Knuth (слайд 29)",1,13,0.4
+"Knuth (слайд 29)",1,14,0.197
+"Knuth (слайд 29)",1,15,0.105
+"Knuth (слайд 29)",1,16,0.941
+"Knuth (слайд 29)",1,17,0.519
+"Knuth (слайд 29)",1,18,0.267
+"Knuth (слайд 29)",1,19,0.131
+"Knuth (слайд 29)",1,20,0.932
+"Knuth (слайд 29)",1,21,0.543
+"Knuth (слайд 29)",1,22,0.275
+"Knuth (слайд 29)",1,23,0.857
+"Knuth (слайд 29)",1,24,0.41
+"Knuth (слайд 29)",1,25,0.197
+"Knuth (слайд 29)",1,26,0.896
+"Knuth (слайд 29)",1,27,0.436
+"Knuth (слайд 29)",1,28,0.201
+"Knuth (слайд 29)",1,29,0.101
+"Knuth (слайд 29)",1,30,0.947
+"Knuth (слайд 29)",1,31,0.495
+"Knuth (слайд 29)",2,0,0
+"Knuth (слайд 29)",2,1,0
+"Knuth (слайд 29)",2,2,1
+"Knuth (слайд 29)",2,3,0
+"Knuth (слайд 29)",2,4,0
+"Knuth (слайд 29)",2,5,0
+"Knuth (слайд 29)",2,6,1
+"Knuth (слайд 29)",2,7,0.499
+"Knuth (слайд 29)",2,8,0.752
+"Knuth (слайд 29)",2,9,0.624
+"Knuth (слайд 29)",2,10,0.311
+"Knuth (слайд 29)",2,11,0.84
+"Knuth (слайд 29)",2,12,0.41
+"Knuth (слайд 29)",2,13,0.796
+"Knuth (слайд 29)",2,14,0.42
+"Knuth (слайд 29)",2,15,0.219
+"Knuth (слайд 29)",2,16,0.11
+"Knuth (слайд 29)",2,17,0.942
+"Knuth (слайд 29)",2,18,0.53
+"Knuth (слайд 29)",2,19,0.254
+"Knuth (слайд 29)",2,20,0.128
+"Knuth (слайд 29)",2,21,0.944
+"Knuth (слайд 29)",2,22,0.543
+"Knuth (слайд 29)",2,23,0.287
+"Knuth (слайд 29)",2,24,0.855
+"Knuth (слайд 29)",2,25,0.443
+"Knuth (слайд 29)",2,26,0.238
+"Knuth (слайд 29)",2,27,0.879
+"Knuth (слайд 29)",2,28,0.433
+"Knuth (слайд 29)",2,29,0.225
+"Knuth (слайд 29)",2,30,0.11
+"Knuth (слайд 29)",2,31,0.95
+"Knuth (слайд 29)",3,0,0
+"Knuth (слайд 29)",3,1,0
+"Knuth (слайд 29)",3,2,0
+"Knuth (слайд 29)",3,3,1
+"Knuth (слайд 29)",3,4,0
+"Knuth (слайд 29)",3,5,0
+"Knuth (слайд 29)",3,6,0
+"Knuth (слайд 29)",3,7,1
+"Knuth (слайд 29)",3,8,0.5
+"Knuth (слайд 29)",3,9,0.747
+"Knuth (слайд 29)",3,10,0.629
+"Knuth (слайд 29)",3,11,0.322
+"Knuth (слайд 29)",3,12,0.842
+"Knuth (слайд 29)",3,13,0.413
+"Knuth (слайд 29)",3,14,0.789
+"Knuth (слайд 29)",3,15,0.396
+"Knuth (слайд 29)",3,16,0.207
+"Knuth (слайд 29)",3,17,0.092
+"Knuth (слайд 29)",3,18,0.954
+"Knuth (слайд 29)",3,19,0.522
+"Knuth (слайд 29)",3,20,0.264
+"Knuth (слайд 29)",3,21,0.132
+"Knuth (слайд 29)",3,22,0.929
+"Knuth (слайд 29)",3,23,0.522
+"Knuth (слайд 29)",3,24,0.245
+"Knuth (слайд 29)",3,25,0.879
+"Knuth (слайд 29)",3,26,0.459
+"Knuth (слайд 29)",3,27,0.226
+"Knuth (слайд 29)",3,28,0.895
+"Knuth (слайд 29)",3,29,0.433
+"Knuth (слайд 29)",3,30,0.218
+"Knuth (слайд 29)",3,31,0.114
+"Knuth (слайд 29)",4,0,0
+"Knuth (слайд 29)",4,1,0
+"Knuth (слайд 29)",4,2,0
+"Knuth (слайд 29)",4,3,0
+"Knuth (слайд 29)",4,4,1
+"Knuth (слайд 29)",4,5,0.5
+"Knuth (слайд 29)",4,6,0.253
+"Knuth (слайд 29)",4,7,0.125
+"Knuth (слайд 29)",4,8,0.939
+"Knuth (слайд 29)",4,9,0.47
+"Knuth (слайд 29)",4,10,0.765
+"Knuth (слайд 29)",4,11,0.624
+"Knuth (слайд 29)",4,12,0.301
+"Knuth (слайд 29)",4,13,0.846
+"Knuth (слайд 29)",4,14,0.43
+"Knuth (слайд 29)",4,15,0.779
+"Knuth (слайд 29)",4,16,0.391
+"Knuth (слайд 29)",4,17,0.193
+"Knuth (слайд 29)",4,18,0.096
+"Knuth (слайд 29)",4,19,0.953
+"Knuth (слайд 29)",4,20,0.523
+"Knuth (слайд 29)",4,21,0.258
+"Knuth (слайд 29)",4,22,0.133
+"Knuth (слайд 29)",4,23,0.933
+"Knuth (слайд 29)",4,24,0.52
+"Knuth (слайд 29)",4,25,0.257
+"Knuth (слайд 29)",4,26,0.871
+"Knuth (слайд 29)",4,27,0.412
+"Knuth (слайд 29)",4,28,0.196
+"Knuth (слайд 29)",4,29,0.898
+"Knuth (слайд 29)",4,30,0.45
+"Knuth (слайд 29)",4,31,0.212
+"Knuth (слайд 29)",5,0,0
+"Knuth (слайд 29)",5,1,0
+"Knuth (слайд 29)",5,2,0
+"Knuth (слайд 29)",5,3,0
+"Knuth (слайд 29)",5,4,0
+"Knuth (слайд 29)",5,5,1
+"Knuth (слайд 29)",5,6,0.502
+"Knuth (слайд 29)",5,7,0.252
+"Knuth (слайд 29)",5,8,0.125
+"Knuth (слайд 29)",5,9,0.936
+"Knuth (слайд 29)",5,10,0.468
+"Knuth (слайд 29)",5,11,0.768
+"Knuth (слайд 29)",5,12,0.621
+"Knuth (слайд 29)",5,13,0.313
+"Knuth (слайд 29)",5,14,0.838
+"Knuth (слайд 29)",5,15,0.404
+"Knuth (слайд 29)",5,16,0.801
+"Knuth (слайд 29)",5,17,0.368
+"Knuth (слайд 29)",5,18,0.208
+"Knuth (слайд 29)",5,19,0.098
+"Knuth (слайд 29)",5,20,0.943
+"Knuth (слайд 29)",5,21,0.517
+"Knuth (слайд 29)",5,22,0.25
+"Knuth (слайд 29)",5,23,0.138
+"Knuth (слайд 29)",5,24,0.929
+"Knuth (слайд 29)",5,25,0.544
+"Knuth (слайд 29)",5,26,0.279
+"Knuth (слайд 29)",5,27,0.864
+"Knuth (слайд 29)",5,28,0.448
+"Knuth (слайд 29)",5,29,0.219
+"Knuth (слайд 29)",5,30,0.895
+"Knuth (слайд 29)",5,31,0.454
+"Knuth (слайд 29)",6,0,0
+"Knuth (слайд 29)",6,1,0
+"Knuth (слайд 29)",6,2,0
+"Knuth (слайд 29)",6,3,0
+"Knuth (слайд 29)",6,4,0
+"Knuth (слайд 29)",6,5,0
+"Knuth (слайд 29)",6,6,1
+"Knuth (слайд 29)",6,7,0.501
+"Knuth (слайд 29)",6,8,0.249
+"Knuth (слайд 29)",6,9,0.126
+"Knuth (слайд 29)",6,10,0.937
+"Knuth (слайд 29)",6,11,0.499
+"Knuth (слайд 29)",6,12,0.765
+"Knuth (слайд 29)",6,13,0.606
+"Knuth (слайд 29)",6,14,0.297
+"Knuth (слайд 29)",6,15,0.854
+"Knuth (слайд 29)",6,16,0.41
+"Knuth (слайд 29)",6,17,0.819
+"Knuth (слайд 29)",6,18,0.424
+"Knuth (слайд 29)",6,19,0.206
+"Knuth (слайд 29)",6,20,0.106
+"Knuth (слайд 29)",6,21,0.951
+"Knuth (слайд 29)",6,22,0.534
+"Knuth (слайд 29)",6,23,0.265
+"Knuth (слайд 29)",6,24,0.132
+"Knuth (слайд 29)",6,25,0.94
+"Knuth (слайд 29)",6,26,0.531
+"Knuth (слайд 29)",6,27,0.273
+"Knuth (слайд 29)",6,28,0.867
+"Knuth (слайд 29)",6,29,0.428
+"Knuth (слайд 29)",6,30,0.23
+"Knuth (слайд 29)",6,31,0.877
+"Knuth (слайд 29)",7,0,0
+"Knuth (слайд 29)",7,1,0
+"Knuth (слайд 29)",7,2,0
+"Knuth (слайд 29)",7,3,0
+"Knuth (слайд 29)",7,4,0
+"Knuth (слайд 29)",7,5,0
+"Knuth (слайд 29)",7,6,0
+"Knuth (слайд 29)",7,7,1
+"Knuth (слайд 29)",7,8,0.505
+"Knuth (слайд 29)",7,9,0.253
+"Knuth (слайд 29)",7,10,0.125
+"Knuth (слайд 29)",7,11,0.927
+"Knuth (слайд 29)",7,12,0.47
+"Knuth (слайд 29)",7,13,0.758
+"Knuth (слайд 29)",7,14,0.602
+"Knuth (слайд 29)",7,15,0.308
+"Knuth (слайд 29)",7,16,0.835
+"Knuth (слайд 29)",7,17,0.4
+"Knuth (слайд 29)",7,18,0.783
+"Knuth (слайд 29)",7,19,0.366
+"Knuth (слайд 29)",7,20,0.191
+"Knuth (слайд 29)",7,21,0.096
+"Knuth (слайд 29)",7,22,0.951
+"Knuth (слайд 29)",7,23,0.527
+"Knuth (слайд 29)",7,24,0.265
+"Knuth (слайд 29)",7,25,0.117
+"Knuth (слайд 29)",7,26,0.942
+"Knuth (слайд 29)",7,27,0.514
+"Knuth (слайд 29)",7,28,0.256
+"Knuth (слайд 29)",7,29,0.876
+"Knuth (слайд 29)",7,30,0.444
+"Knuth (слайд 29)",7,31,0.228
+"Knuth (слайд 29)",8,0,0
+"Knuth (слайд 29)",8,1,0
+"Knuth (слайд 29)",8,2,0
+"Knuth (слайд 29)",8,3,0
+"Knuth (слайд 29)",8,4,0
+"Knuth (слайд 29)",8,5,0
+"Knuth (слайд 29)",8,6,0
+"Knuth (слайд 29)",8,7,0
+"Knuth (слайд 29)",8,8,1
+"Knuth (слайд 29)",8,9,0.514
+"Knuth (слайд 29)",8,10,0.255
+"Knuth (слайд 29)",8,11,0.126
+"Knuth (слайд 29)",8,12,0.949
+"Knuth (слайд 29)",8,13,0.462
+"Knuth (слайд 29)",8,14,0.76
+"Knuth (слайд 29)",8,15,0.619
+"Knuth (слайд 29)",8,16,0.316
+"Knuth (слайд 29)",8,17,0.825
+"Knuth (слайд 29)",8,18,0.404
+"Knuth (слайд 29)",8,19,0.804
+"Knuth (слайд 29)",8,20,0.404
+"Knuth (слайд 29)",8,21,0.195
+"Knuth (слайд 29)",8,22,0.103
+"Knuth (слайд 29)",8,23,0.947
+"Knuth (слайд 29)",8,24,0.525
+"Knuth (слайд 29)",8,25,0.251
+"Knuth (слайд 29)",8,26,0.125
+"Knuth (слайд 29)",8,27,0.952
+"Knuth (слайд 29)",8,28,0.525
+"Knuth (слайд 29)",8,29,0.252
+"Knuth (слайд 29)",8,30,0.88
+"Knuth (слайд 29)",8,31,0.455
+"Knuth (слайд 29)",9,0,0
+"Knuth (слайд 29)",9,1,0
+"Knuth (слайд 29)",9,2,0
+"Knuth (слайд 29)",9,3,0
+"Knuth (слайд 29)",9,4,0
+"Knuth (слайд 29)",9,5,0
+"Knuth (слайд 29)",9,6,0
+"Knuth (слайд 29)",9,7,0
+"Knuth (слайд 29)",9,8,0
+"Knuth (слайд 29)",9,9,1
+"Knuth (слайд 29)",9,10,0.5
+"Knuth (слайд 29)",9,11,0.233
+"Knuth (слайд 29)",9,12,0.107
+"Knuth (слайд 29)",9,13,0.947
+"Knuth (слайд 29)",9,14,0.485
+"Knuth (слайд 29)",9,15,0.75
+"Knuth (слайд 29)",9,16,0.628
+"Knuth (слайд 29)",9,17,0.316
+"Knuth (слайд 29)",9,18,0.826
+"Knuth (слайд 29)",9,19,0.417
+"Knuth (слайд 29)",9,20,0.785
+"Knuth (слайд 29)",9,21,0.403
+"Knuth (слайд 29)",9,22,0.214
+"Knuth (слайд 29)",9,23,0.104
+"Knuth (слайд 29)",9,24,0.952
+"Knuth (слайд 29)",9,25,0.529
+"Knuth (слайд 29)",9,26,0.274
+"Knuth (слайд 29)",9,27,0.137
+"Knuth (слайд 29)",9,28,0.931
+"Knuth (слайд 29)",9,29,0.56
+"Knuth (слайд 29)",9,30,0.288
+"Knuth (слайд 29)",9,31,0.858
+"Knuth (слайд 29)",10,0,0
+"Knuth (слайд 29)",10,1,0
+"Knuth (слайд 29)",10,2,0
+"Knuth (слайд 29)",10,3,0
+"Knuth (слайд 29)",10,4,0
+"Knuth (слайд 29)",10,5,0
+"Knuth (слайд 29)",10,6,0
+"Knuth (слайд 29)",10,7,0
+"Knuth (слайд 29)",10,8,0
+"Knuth (слайд 29)",10,9,0
+"Knuth (слайд 29)",10,10,1
+"Knuth (слайд 29)",10,11,0.5
+"Knuth (слайд 29)",10,12,0.26
+"Knuth (слайд 29)",10,13,0.127
+"Knuth (слайд 29)",10,14,0.934
+"Knuth (слайд 29)",10,15,0.456
+"Knuth (слайд 29)",10,16,0.748
+"Knuth (слайд 29)",10,17,0.624
+"Knuth (слайд 29)",10,18,0.316
+"Knuth (слайд 29)",10,19,0.847
+"Knuth (слайд 29)",10,20,0.441
+"Knuth (слайд 29)",10,21,0.783
+"Knuth (слайд 29)",10,22,0.4
+"Knuth (слайд 29)",10,23,0.215
+"Knuth (слайд 29)",10,24,0.093
+"Knuth (слайд 29)",10,25,0.947
+"Knuth (слайд 29)",10,26,0.519
+"Knuth (слайд 29)",10,27,0.244
+"Knuth (слайд 29)",10,28,0.117
+"Knuth (слайд 29)",10,29,0.947
+"Knuth (слайд 29)",10,30,0.534
+"Knuth (слайд 29)",10,31,0.266
+"Knuth (слайд 29)",11,0,0
+"Knuth (слайд 29)",11,1,0
+"Knuth (слайд 29)",11,2,0
+"Knuth (слайд 29)",11,3,0
+"Knuth (слайд 29)",11,4,0
+"Knuth (слайд 29)",11,5,0
+"Knuth (слайд 29)",11,6,0
+"Knuth (слайд 29)",11,7,0
+"Knuth (слайд 29)",11,8,0
+"Knuth (слайд 29)",11,9,0
+"Knuth (слайд 29)",11,10,0
+"Knuth (слайд 29)",11,11,1
+"Knuth (слайд 29)",11,12,0.497
+"Knuth (слайд 29)",11,13,0.252
+"Knuth (слайд 29)",11,14,0.136
+"Knuth (слайд 29)",11,15,0.93
+"Knuth (слайд 29)",11,16,0.462
+"Knuth (слайд 29)",11,17,0.771
+"Knuth (слайд 29)",11,18,0.621
+"Knuth (слайд 29)",11,19,0.304
+"Knuth (слайд 29)",11,20,0.836
+"Knuth (слайд 29)",11,21,0.42
+"Knuth (слайд 29)",11,22,0.781
+"Knuth (слайд 29)",11,23,0.387
+"Knuth (слайд 29)",11,24,0.176
+"Knuth (слайд 29)",11,25,0.087
+"Knuth (слайд 29)",11,26,0.961
+"Knuth (слайд 29)",11,27,0.509
+"Knuth (слайд 29)",11,28,0.239
+"Knuth (слайд 29)",11,29,0.135
+"Knuth (слайд 29)",11,30,0.929
+"Knuth (слайд 29)",11,31,0.56
+"Knuth (слайд 29)",12,0,0
+"Knuth (слайд 29)",12,1,0
+"Knuth (слайд 29)",12,2,0
+"Knuth (слайд 29)",12,3,0
+"Knuth (слайд 29)",12,4,0
+"Knuth (слайд 29)",12,5,0
+"Knuth (слайд 29)",12,6,0
+"Knuth (слайд 29)",12,7,0
+"Knuth (слайд 29)",12,8,0
+"Knuth (слайд 29)",12,9,0
+"Knuth (слайд 29)",12,10,0
+"Knuth (слайд 29)",12,11,0
+"Knuth (слайд 29)",12,12,1
+"Knuth (слайд 29)",12,13,0.499
+"Knuth (слайд 29)",12,14,0.248
+"Knuth (слайд 29)",12,15,0.119
+"Knuth (слайд 29)",12,16,0.938
+"Knuth (слайд 29)",12,17,0.465
+"Knuth (слайд 29)",12,18,0.763
+"Knuth (слайд 29)",12,19,0.637
+"Knuth (слайд 29)",12,20,0.329
+"Knuth (слайд 29)",12,21,0.847
+"Knuth (слайд 29)",12,22,0.434
+"Knuth (слайд 29)",12,23,0.762
+"Knuth (слайд 29)",12,24,0.368
+"Knuth (слайд 29)",12,25,0.191
+"Knuth (слайд 29)",12,26,0.095
+"Knuth (слайд 29)",12,27,0.96
+"Knuth (слайд 29)",12,28,0.517
+"Knuth (слайд 29)",12,29,0.258
+"Knuth (слайд 29)",12,30,0.132
+"Knuth (слайд 29)",12,31,0.937
+"Knuth (слайд 29)",13,0,0
+"Knuth (слайд 29)",13,1,0
+"Knuth (слайд 29)",13,2,0
+"Knuth (слайд 29)",13,3,0
+"Knuth (слайд 29)",13,4,0
+"Knuth (слайд 29)",13,5,0
+"Knuth (слайд 29)",13,6,0
+"Knuth (слайд 29)",13,7,0
+"Knuth (слайд 29)",13,8,0
+"Knuth (слайд 29)",13,9,0
+"Knuth (слайд 29)",13,10,0
+"Knuth (слайд 29)",13,11,0
+"Knuth (слайд 29)",13,12,0
+"Knuth (слайд 29)",13,13,1
+"Knuth (слайд 29)",13,14,0.498
+"Knuth (слайд 29)",13,15,0.246
+"Knuth (слайд 29)",13,16,0.13
+"Knuth (слайд 29)",13,17,0.934
+"Knuth (слайд 29)",13,18,0.456
+"Knuth (слайд 29)",13,19,0.777
+"Knuth (слайд 29)",13,20,0.592
+"Knuth (слайд 29)",13,21,0.316
+"Knuth (слайд 29)",13,22,0.843
+"Knuth (слайд 29)",13,23,0.435
+"Knuth (слайд 29)",13,24,0.776
+"Knuth (слайд 29)",13,25,0.382
+"Knuth (слайд 29)",13,26,0.201
+"Knuth (слайд 29)",13,27,0.087
+"Knuth (слайд 29)",13,28,0.954
+"Knuth (слайд 29)",13,29,0.545
+"Knuth (слайд 29)",13,30,0.272
+"Knuth (слайд 29)",13,31,0.134
+"Knuth (слайд 29)",14,0,0
+"Knuth (слайд 29)",14,1,0
+"Knuth (слайд 29)",14,2,0
+"Knuth (слайд 29)",14,3,0
+"Knuth (слайд 29)",14,4,0
+"Knuth (слайд 29)",14,5,0
+"Knuth (слайд 29)",14,6,0
+"Knuth (слайд 29)",14,7,0
+"Knuth (слайд 29)",14,8,0
+"Knuth (слайд 29)",14,9,0
+"Knuth (слайд 29)",14,10,0
+"Knuth (слайд 29)",14,11,0
+"Knuth (слайд 29)",14,12,0
+"Knuth (слайд 29)",14,13,0
+"Knuth (слайд 29)",14,14,1
+"Knuth (слайд 29)",14,15,0.509
+"Knuth (слайд 29)",14,16,0.257
+"Knuth (слайд 29)",14,17,0.125
+"Knuth (слайд 29)",14,18,0.929
+"Knuth (слайд 29)",14,19,0.469
+"Knuth (слайд 29)",14,20,0.747
+"Knuth (слайд 29)",14,21,0.625
+"Knuth (слайд 29)",14,22,0.314
+"Knuth (слайд 29)",14,23,0.831
+"Knuth (слайд 29)",14,24,0.41
+"Knuth (слайд 29)",14,25,0.8
+"Knuth (слайд 29)",14,26,0.405
+"Knuth (слайд 29)",14,27,0.203
+"Knuth (слайд 29)",14,28,0.1
+"Knuth (слайд 29)",14,29,0.945
+"Knuth (слайд 29)",14,30,0.506
+"Knuth (слайд 29)",14,31,0.244
+"Knuth (слайд 29)",15,0,0
+"Knuth (слайд 29)",15,1,0
+"Knuth (слайд 29)",15,2,0
+"Knuth (слайд 29)",15,3,0
+"Knuth (слайд 29)",15,4,0
+"Knuth (слайд 29)",15,5,0
+"Knuth (слайд 29)",15,6,0
+"Knuth (слайд 29)",15,7,0
+"Knuth (слайд 29)",15,8,0
+"Knuth (слайд 29)",15,9,0
+"Knuth (слайд 29)",15,10,0
+"Knuth (слайд 29)",15,11,0
+"Knuth (слайд 29)",15,12,0
+"Knuth (слайд 29)",15,13,0
+"Knuth (слайд 29)",15,14,0
+"Knuth (слайд 29)",15,15,1
+"Knuth (слайд 29)",15,16,0.487
+"Knuth (слайд 29)",15,17,0.243
+"Knuth (слайд 29)",15,18,0.13
+"Knuth (слайд 29)",15,19,0.939
+"Knuth (слайд 29)",15,20,0.455
+"Knuth (слайд 29)",15,21,0.78
+"Knuth (слайд 29)",15,22,0.614
+"Knuth (слайд 29)",15,23,0.305
+"Knuth (слайд 29)",15,24,0.852
+"Knuth (слайд 29)",15,25,0.437
+"Knuth (слайд 29)",15,26,0.773
+"Knuth (слайд 29)",15,27,0.376
+"Knuth (слайд 29)",15,28,0.182
+"Knuth (слайд 29)",15,29,0.09
+"Knuth (слайд 29)",15,30,0.952
+"Knuth (слайд 29)",15,31,0.539
+"Knuth (слайд 29)",16,0,0
+"Knuth (слайд 29)",16,1,0
+"Knuth (слайд 29)",16,2,0
+"Knuth (слайд 29)",16,3,0
+"Knuth (слайд 29)",16,4,0
+"Knuth (слайд 29)",16,5,0
+"Knuth (слайд 29)",16,6,0
+"Knuth (слайд 29)",16,7,0
+"Knuth (слайд 29)",16,8,0
+"Knuth (слайд 29)",16,9,0
+"Knuth (слайд 29)",16,10,0
+"Knuth (слайд 29)",16,11,0
+"Knuth (слайд 29)",16,12,0
+"Knuth (слайд 29)",16,13,0
+"Knuth (слайд 29)",16,14,0
+"Knuth (слайд 29)",16,15,0
+"Knuth (слайд 29)",16,16,1
+"Knuth (слайд 29)",16,17,0.516
+"Knuth (слайд 29)",16,18,0.251
+"Knuth (слайд 29)",16,19,0.12
+"Knuth (слайд 29)",16,20,0.937
+"Knuth (слайд 29)",16,21,0.482
+"Knuth (слайд 29)",16,22,0.756
+"Knuth (слайд 29)",16,23,0.602
+"Knuth (слайд 29)",16,24,0.306
+"Knuth (слайд 29)",16,25,0.844
+"Knuth (слайд 29)",16,26,0.409
+"Knuth (слайд 29)",16,27,0.809
+"Knuth (слайд 29)",16,28,0.393
+"Knuth (слайд 29)",16,29,0.202
+"Knuth (слайд 29)",16,30,0.103
+"Knuth (слайд 29)",16,31,0.942
+"Knuth (слайд 29)",17,0,0
+"Knuth (слайд 29)",17,1,0
+"Knuth (слайд 29)",17,2,0
+"Knuth (слайд 29)",17,3,0
+"Knuth (слайд 29)",17,4,0
+"Knuth (слайд 29)",17,5,0
+"Knuth (слайд 29)",17,6,0
+"Knuth (слайд 29)",17,7,0
+"Knuth (слайд 29)",17,8,0
+"Knuth (слайд 29)",17,9,0
+"Knuth (слайд 29)",17,10,0
+"Knuth (слайд 29)",17,11,0
+"Knuth (слайд 29)",17,12,0
+"Knuth (слайд 29)",17,13,0
+"Knuth (слайд 29)",17,14,0
+"Knuth (слайд 29)",17,15,0
+"Knuth (слайд 29)",17,16,0
+"Knuth (слайд 29)",17,17,1
+"Knuth (слайд 29)",17,18,0.499
+"Knuth (слайд 29)",17,19,0.247
+"Knuth (слайд 29)",17,20,0.129
+"Knuth (слайд 29)",17,21,0.936
+"Knuth (слайд 29)",17,22,0.461
+"Knuth (слайд 29)",17,23,0.753
+"Knuth (слайд 29)",17,24,0.613
+"Knuth (слайд 29)",17,25,0.303
+"Knuth (слайд 29)",17,26,0.84
+"Knuth (слайд 29)",17,27,0.42
+"Knuth (слайд 29)",17,28,0.792
+"Knuth (слайд 29)",17,29,0.406
+"Knuth (слайд 29)",17,30,0.199
+"Knuth (слайд 29)",17,31,0.098
+"Knuth (слайд 29)",18,0,0
+"Knuth (слайд 29)",18,1,0
+"Knuth (слайд 29)",18,2,0
+"Knuth (слайд 29)",18,3,0
+"Knuth (слайд 29)",18,4,0
+"Knuth (слайд 29)",18,5,0
+"Knuth (слайд 29)",18,6,0
+"Knuth (слайд 29)",18,7,0
+"Knuth (слайд 29)",18,8,0
+"Knuth (слайд 29)",18,9,0
+"Knuth (слайд 29)",18,10,0
+"Knuth (слайд 29)",18,11,0
+"Knuth (слайд 29)",18,12,0
+"Knuth (слайд 29)",18,13,0
+"Knuth (слайд 29)",18,14,0
+"Knuth (слайд 29)",18,15,0
+"Knuth (слайд 29)",18,16,0
+"Knuth (слайд 29)",18,17,0
+"Knuth (слайд 29)",18,18,1
+"Knuth (слайд 29)",18,19,0.507
+"Knuth (слайд 29)",18,20,0.257
+"Knuth (слайд 29)",18,21,0.123
+"Knuth (слайд 29)",18,22,0.937
+"Knuth (слайд 29)",18,23,0.459
+"Knuth (слайд 29)",18,24,0.779
+"Knuth (слайд 29)",18,25,0.603
+"Knuth (слайд 29)",18,26,0.292
+"Knuth (слайд 29)",18,27,0.839
+"Knuth (слайд 29)",18,28,0.418
+"Knuth (слайд 29)",18,29,0.796
+"Knuth (слайд 29)",18,30,0.393
+"Knuth (слайд 29)",18,31,0.199
+"Knuth (слайд 29)",19,0,0
+"Knuth (слайд 29)",19,1,0
+"Knuth (слайд 29)",19,2,0
+"Knuth (слайд 29)",19,3,0
+"Knuth (слайд 29)",19,4,0
+"Knuth (слайд 29)",19,5,0
+"Knuth (слайд 29)",19,6,0
+"Knuth (слайд 29)",19,7,0
+"Knuth (слайд 29)",19,8,0
+"Knuth (слайд 29)",19,9,0
+"Knuth (слайд 29)",19,10,0
+"Knuth (слайд 29)",19,11,0
+"Knuth (слайд 29)",19,12,0
+"Knuth (слайд 29)",19,13,0
+"Knuth (слайд 29)",19,14,0
+"Knuth (слайд 29)",19,15,0
+"Knuth (слайд 29)",19,16,0
+"Knuth (слайд 29)",19,17,0
+"Knuth (слайд 29)",19,18,0
+"Knuth (слайд 29)",19,19,1
+"Knuth (слайд 29)",19,20,0.51
+"Knuth (слайд 29)",19,21,0.25
+"Knuth (слайд 29)",19,22,0.136
+"Knuth (слайд 29)",19,23,0.922
+"Knuth (слайд 29)",19,24,0.452
+"Knuth (слайд 29)",19,25,0.776
+"Knuth (слайд 29)",19,26,0.606
+"Knuth (слайд 29)",19,27,0.305
+"Knuth (слайд 29)",19,28,0.848
+"Knuth (слайд 29)",19,29,0.391
+"Knuth (слайд 29)",19,30,0.808
+"Knuth (слайд 29)",19,31,0.419
+"Knuth (слайд 29)",20,0,0
+"Knuth (слайд 29)",20,1,0
+"Knuth (слайд 29)",20,2,0
+"Knuth (слайд 29)",20,3,0
+"Knuth (слайд 29)",20,4,0
+"Knuth (слайд 29)",20,5,0
+"Knuth (слайд 29)",20,6,0
+"Knuth (слайд 29)",20,7,0
+"Knuth (слайд 29)",20,8,0
+"Knuth (слайд 29)",20,9,0
+"Knuth (слайд 29)",20,10,0
+"Knuth (слайд 29)",20,11,0
+"Knuth (слайд 29)",20,12,0
+"Knuth (слайд 29)",20,13,0
+"Knuth (слайд 29)",20,14,0
+"Knuth (слайд 29)",20,15,0
+"Knuth (слайд 29)",20,16,0
+"Knuth (слайд 29)",20,17,0
+"Knuth (слайд 29)",20,18,0
+"Knuth (слайд 29)",20,19,0
+"Knuth (слайд 29)",20,20,1
+"Knuth (слайд 29)",20,21,0.484
+"Knuth (слайд 29)",20,22,0.248
+"Knuth (слайд 29)",20,23,0.13
+"Knuth (слайд 29)",20,24,0.944
+"Knuth (слайд 29)",20,25,0.479
+"Knuth (слайд 29)",20,26,0.75
+"Knuth (слайд 29)",20,27,0.613
+"Knuth (слайд 29)",20,28,0.309
+"Knuth (слайд 29)",20,29,0.843
+"Knuth (слайд 29)",20,30,0.427
+"Knuth (слайд 29)",20,31,0.785
+"Knuth (слайд 29)",21,0,0
+"Knuth (слайд 29)",21,1,0
+"Knuth (слайд 29)",21,2,0
+"Knuth (слайд 29)",21,3,0
+"Knuth (слайд 29)",21,4,0
+"Knuth (слайд 29)",21,5,0
+"Knuth (слайд 29)",21,6,0
+"Knuth (слайд 29)",21,7,0
+"Knuth (слайд 29)",21,8,0
+"Knuth (слайд 29)",21,9,0
+"Knuth (слайд 29)",21,10,0
+"Knuth (слайд 29)",21,11,0
+"Knuth (слайд 29)",21,12,0
+"Knuth (слайд 29)",21,13,0
+"Knuth (слайд 29)",21,14,0
+"Knuth (слайд 29)",21,15,0
+"Knuth (слайд 29)",21,16,0
+"Knuth (слайд 29)",21,17,0
+"Knuth (слайд 29)",21,18,0
+"Knuth (слайд 29)",21,19,0
+"Knuth (слайд 29)",21,20,0
+"Knuth (слайд 29)",21,21,1
+"Knuth (слайд 29)",21,22,0.468
+"Knuth (слайд 29)",21,23,0.242
+"Knuth (слайд 29)",21,24,0.111
+"Knuth (слайд 29)",21,25,0.939
+"Knuth (слайд 29)",21,26,0.452
+"Knuth (слайд 29)",21,27,0.767
+"Knuth (слайд 29)",21,28,0.608
+"Knuth (слайд 29)",21,29,0.306
+"Knuth (слайд 29)",21,30,0.853
+"Knuth (слайд 29)",21,31,0.401
+"Knuth (слайд 29)",22,0,0
+"Knuth (слайд 29)",22,1,0
+"Knuth (слайд 29)",22,2,0
+"Knuth (слайд 29)",22,3,0
+"Knuth (слайд 29)",22,4,0
+"Knuth (слайд 29)",22,5,0
+"Knuth (слайд 29)",22,6,0
+"Knuth (слайд 29)",22,7,0
+"Knuth (слайд 29)",22,8,0
+"Knuth (слайд 29)",22,9,0
+"Knuth (слайд 29)",22,10,0
+"Knuth (слайд 29)",22,11,0
+"Knuth (слайд 29)",22,12,0
+"Knuth (слайд 29)",22,13,0
+"Knuth (слайд 29)",22,14,0
+"Knuth (слайд 29)",22,15,0
+"Knuth (слайд 29)",22,16,0
+"Knuth (слайд 29)",22,17,0
+"Knuth (слайд 29)",22,18,0
+"Knuth (слайд 29)",22,19,0
+"Knuth (слайд 29)",22,20,0
+"Knuth (слайд 29)",22,21,0
+"Knuth (слайд 29)",22,22,1
+"Knuth (слайд 29)",22,23,0.484
+"Knuth (слайд 29)",22,24,0.227
+"Knuth (слайд 29)",22,25,0.112
+"Knuth (слайд 29)",22,26,0.943
+"Knuth (слайд 29)",22,27,0.468
+"Knuth (слайд 29)",22,28,0.776
+"Knuth (слайд 29)",22,29,0.606
+"Knuth (слайд 29)",22,30,0.282
+"Knuth (слайд 29)",22,31,0.864
+"Knuth (слайд 29)",23,0,0
+"Knuth (слайд 29)",23,1,0
+"Knuth (слайд 29)",23,2,0
+"Knuth (слайд 29)",23,3,0
+"Knuth (слайд 29)",23,4,0
+"Knuth (слайд 29)",23,5,0
+"Knuth (слайд 29)",23,6,0
+"Knuth (слайд 29)",23,7,0
+"Knuth (слайд 29)",23,8,0
+"Knuth (слайд 29)",23,9,0
+"Knuth (слайд 29)",23,10,0
+"Knuth (слайд 29)",23,11,0
+"Knuth (слайд 29)",23,12,0
+"Knuth (слайд 29)",23,13,0
+"Knuth (слайд 29)",23,14,0
+"Knuth (слайд 29)",23,15,0
+"Knuth (слайд 29)",23,16,0
+"Knuth (слайд 29)",23,17,0
+"Knuth (слайд 29)",23,18,0
+"Knuth (слайд 29)",23,19,0
+"Knuth (слайд 29)",23,20,0
+"Knuth (слайд 29)",23,21,0
+"Knuth (слайд 29)",23,22,0
+"Knuth (слайд 29)",23,23,1
+"Knuth (слайд 29)",23,24,0.48
+"Knuth (слайд 29)",23,25,0.238
+"Knuth (слайд 29)",23,26,0.121
+"Knuth (слайд 29)",23,27,0.953
+"Knuth (слайд 29)",23,28,0.462
+"Knuth (слайд 29)",23,29,0.763
+"Knuth (слайд 29)",23,30,0.603
+"Knuth (слайд 29)",23,31,0.311
+"Knuth (слайд 29)",24,0,0
+"Knuth (слайд 29)",24,1,0
+"Knuth (слайд 29)",24,2,0
+"Knuth (слайд 29)",24,3,0
+"Knuth (слайд 29)",24,4,0
+"Knuth (слайд 29)",24,5,0
+"Knuth (слайд 29)",24,6,0
+"Knuth (слайд 29)",24,7,0
+"Knuth (слайд 29)",24,8,0
+"Knuth (слайд 29)",24,9,0
+"Knuth (слайд 29)",24,10,0
+"Knuth (слайд 29)",24,11,0
+"Knuth (слайд 29)",24,12,0
+"Knuth (слайд 29)",24,13,0
+"Knuth (слайд 29)",24,14,0
+"Knuth (слайд 29)",24,15,0
+"Knuth (слайд 29)",24,16,0
+"Knuth (слайд 29)",24,17,0
+"Knuth (слайд 29)",24,18,0
+"Knuth (слайд 29)",24,19,0
+"Knuth (слайд 29)",24,20,0
+"Knuth (слайд 29)",24,21,0
+"Knuth (слайд 29)",24,22,0
+"Knuth (слайд 29)",24,23,0
+"Knuth (слайд 29)",24,24,1
+"Knuth (слайд 29)",24,25,0.498
+"Knuth (слайд 29)",24,26,0.259
+"Knuth (слайд 29)",24,27,0.129
+"Knuth (слайд 29)",24,28,0.935
+"Knuth (слайд 29)",24,29,0.458
+"Knuth (слайд 29)",24,30,0.769
+"Knuth (слайд 29)",24,31,0.634
+"Knuth (слайд 29)",25,0,0
+"Knuth (слайд 29)",25,1,0
+"Knuth (слайд 29)",25,2,0
+"Knuth (слайд 29)",25,3,0
+"Knuth (слайд 29)",25,4,0
+"Knuth (слайд 29)",25,5,0
+"Knuth (слайд 29)",25,6,0
+"Knuth (слайд 29)",25,7,0
+"Knuth (слайд 29)",25,8,0
+"Knuth (слайд 29)",25,9,0
+"Knuth (слайд 29)",25,10,0
+"Knuth (слайд 29)",25,11,0
+"Knuth (слайд 29)",25,12,0
+"Knuth (слайд 29)",25,13,0
+"Knuth (слайд 29)",25,14,0
+"Knuth (слайд 29)",25,15,0
+"Knuth (слайд 29)",25,16,0
+"Knuth (слайд 29)",25,17,0
+"Knuth (слайд 29)",25,18,0
+"Knuth (слайд 29)",25,19,0
+"Knuth (слайд 29)",25,20,0
+"Knuth (слайд 29)",25,21,0
+"Knuth (слайд 29)",25,22,0
+"Knuth (слайд 29)",25,23,0
+"Knuth (слайд 29)",25,24,0
+"Knuth (слайд 29)",25,25,1
+"Knuth (слайд 29)",25,26,0.492
+"Knuth (слайд 29)",25,27,0.245
+"Knuth (слайд 29)",25,28,0.111
+"Knuth (слайд 29)",25,29,0.939
+"Knuth (слайд 29)",25,30,0.472
+"Knuth (слайд 29)",25,31,0.773
+"Knuth (слайд 29)",26,0,0
+"Knuth (слайд 29)",26,1,0
+"Knuth (слайд 29)",26,2,0
+"Knuth (слайд 29)",26,3,0
+"Knuth (слайд 29)",26,4,0
+"Knuth (слайд 29)",26,5,0
+"Knuth (слайд 29)",26,6,0
+"Knuth (слайд 29)",26,7,0
+"Knuth (слайд 29)",26,8,0
+"Knuth (слайд 29)",26,9,0
+"Knuth (слайд 29)",26,10,0
+"Knuth (слайд 29)",26,11,0
+"Knuth (слайд 29)",26,12,0
+"Knuth (слайд 29)",26,13,0
+"Knuth (слайд 29)",26,14,0
+"Knuth (слайд 29)",26,15,0
+"Knuth (слайд 29)",26,16,0
+"Knuth (слайд 29)",26,17,0
+"Knuth (слайд 29)",26,18,0
+"Knuth (слайд 29)",26,19,0
+"Knuth (слайд 29)",26,20,0
+"Knuth (слайд 29)",26,21,0
+"Knuth (слайд 29)",26,22,0
+"Knuth (слайд 29)",26,23,0
+"Knuth (слайд 29)",26,24,0
+"Knuth (слайд 29)",26,25,0
+"Knuth (слайд 29)",26,26,1
+"Knuth (слайд 29)",26,27,0.531
+"Knuth (слайд 29)",26,28,0.257
+"Knuth (слайд 29)",26,29,0.129
+"Knuth (слайд 29)",26,30,0.937
+"Knuth (слайд 29)",26,31,0.464
+"Knuth (слайд 29)",27,0,0
+"Knuth (слайд 29)",27,1,0
+"Knuth (слайд 29)",27,2,0
+"Knuth (слайд 29)",27,3,0
+"Knuth (слайд 29)",27,4,0
+"Knuth (слайд 29)",27,5,0
+"Knuth (слайд 29)",27,6,0
+"Knuth (слайд 29)",27,7,0
+"Knuth (слайд 29)",27,8,0
+"Knuth (слайд 29)",27,9,0
+"Knuth (слайд 29)",27,10,0
+"Knuth (слайд 29)",27,11,0
+"Knuth (слайд 29)",27,12,0
+"Knuth (слайд 29)",27,13,0
+"Knuth (слайд 29)",27,14,0
+"Knuth (слайд 29)",27,15,0
+"Knuth (слайд 29)",27,16,0
+"Knuth (слайд 29)",27,17,0
+"Knuth (слайд 29)",27,18,0
+"Knuth (слайд 29)",27,19,0
+"Knuth (слайд 29)",27,20,0
+"Knuth (слайд 29)",27,21,0
+"Knuth (слайд 29)",27,22,0
+"Knuth (слайд 29)",27,23,0
+"Knuth (слайд 29)",27,24,0
+"Knuth (слайд 29)",27,25,0
+"Knuth (слайд 29)",27,26,0
+"Knuth (слайд 29)",27,27,1
+"Knuth (слайд 29)",27,28,0.51
+"Knuth (слайд 29)",27,29,0.259
+"Knuth (слайд 29)",27,30,0.141
+"Knuth (слайд 29)",27,31,0.917
+"Knuth (слайд 29)",28,0,0
+"Knuth (слайд 29)",28,1,0
+"Knuth (слайд 29)",28,2,0
+"Knuth (слайд 29)",28,3,0
+"Knuth (слайд 29)",28,4,0
+"Knuth (слайд 29)",28,5,0
+"Knuth (слайд 29)",28,6,0
+"Knuth (слайд 29)",28,7,0
+"Knuth (слайд 29)",28,8,0
+"Knuth (слайд 29)",28,9,0
+"Knuth (слайд 29)",28,10,0
+"Knuth (слайд 29)",28,11,0
+"Knuth (слайд 29)",28,12,0
+"Knuth (слайд 29)",28,13,0
+"Knuth (слайд 29)",28,14,0
+"Knuth (слайд 29)",28,15,0
+"Knuth (слайд 29)",28,16,0
+"Knuth (слайд 29)",28,17,0
+"Knuth (слайд 29)",28,18,0
+"Knuth (слайд 29)",28,19,0
+"Knuth (слайд 29)",28,20,0
+"Knuth (слайд 29)",28,21,0
+"Knuth (слайд 29)",28,22,0
+"Knuth (слайд 29)",28,23,0
+"Knuth (слайд 29)",28,24,0
+"Knuth (слайд 29)",28,25,0
+"Knuth (слайд 29)",28,26,0
+"Knuth (слайд 29)",28,27,0
+"Knuth (слайд 29)",28,28,1
+"Knuth (слайд 29)",28,29,0.506
+"Knuth (слайд 29)",28,30,0.264
+"Knuth (слайд 29)",28,31,0.125
+"Knuth (слайд 29)",29,0,0
+"Knuth (слайд 29)",29,1,0
+"Knuth (слайд 29)",29,2,0
+"Knuth (слайд 29)",29,3,0
+"Knuth (слайд 29)",29,4,0
+"Knuth (слайд 29)",29,5,0
+"Knuth (слайд 29)",29,6,0
+"Knuth (слайд 29)",29,7,0
+"Knuth (слайд 29)",29,8,0
+"Knuth (слайд 29)",29,9,0
+"Knuth (слайд 29)",29,10,0
+"Knuth (слайд 29)",29,11,0
+"Knuth (слайд 29)",29,12,0
+"Knuth (слайд 29)",29,13,0
+"Knuth (слайд 29)",29,14,0
+"Knuth (слайд 29)",29,15,0
+"Knuth (слайд 29)",29,16,0
+"Knuth (слайд 29)",29,17,0
+"Knuth (слайд 29)",29,18,0
+"Knuth (слайд 29)",29,19,0
+"Knuth (слайд 29)",29,20,0
+"Knuth (слайд 29)",29,21,0
+"Knuth (слайд 29)",29,22,0
+"Knuth (слайд 29)",29,23,0
+"Knuth (слайд 29)",29,24,0
+"Knuth (слайд 29)",29,25,0
+"Knuth (слайд 29)",29,26,0
+"Knuth (слайд 29)",29,27,0
+"Knuth (слайд 29)",29,28,0
+"Knuth (слайд 29)",29,29,1
+"Knuth (слайд 29)",29,30,0.496
+"Knuth (слайд 29)",29,31,0.255
+"Knuth (слайд 29)",30,0,0
+"Knuth (слайд 29)",30,1,0
+"Knuth (слайд 29)",30,2,0
+"Knuth (слайд 29)",30,3,0
+"Knuth (слайд 29)",30,4,0
+"Knuth (слайд 29)",30,5,0
+"Knuth (слайд 29)",30,6,0
+"Knuth (слайд 29)",30,7,0
+"Knuth (слайд 29)",30,8,0
+"Knuth (слайд 29)",30,9,0
+"Knuth (слайд 29)",30,10,0
+"Knuth (слайд 29)",30,11,0
+"Knuth (слайд 29)",30,12,0
+"Knuth (слайд 29)",30,13,0
+"Knuth (слайд 29)",30,14,0
+"Knuth (слайд 29)",30,15,0
+"Knuth (слайд 29)",30,16,0
+"Knuth (слайд 29)",30,17,0
+"Knuth (слайд 29)",30,18,0
+"Knuth (слайд 29)",30,19,0
+"Knuth (слайд 29)",30,20,0
+"Knuth (слайд 29)",30,21,0
+"Knuth (слайд 29)",30,22,0
+"Knuth (слайд 29)",30,23,0
+"Knuth (слайд 29)",30,24,0
+"Knuth (слайд 29)",30,25,0
+"Knuth (слайд 29)",30,26,0
+"Knuth (слайд 29)",30,27,0
+"Knuth (слайд 29)",30,28,0
+"Knuth (слайд 29)",30,29,0
+"Knuth (слайд 29)",30,30,1
+"Knuth (слайд 29)",30,31,0.493
+"Knuth (слайд 29)",31,0,0
+"Knuth (слайд 29)",31,1,0
+"Knuth (слайд 29)",31,2,0
+"Knuth (слайд 29)",31,3,0
+"Knuth (слайд 29)",31,4,0
+"Knuth (слайд 29)",31,5,0
+"Knuth (слайд 29)",31,6,0
+"Knuth (слайд 29)",31,7,0
+"Knuth (слайд 29)",31,8,0
+"Knuth (слайд 29)",31,9,0
+"Knuth (слайд 29)",31,10,0
+"Knuth (слайд 29)",31,11,0
+"Knuth (слайд 29)",31,12,0
+"Knuth (слайд 29)",31,13,0
+"Knuth (слайд 29)",31,14,0
+"Knuth (слайд 29)",31,15,0
+"Knuth (слайд 29)",31,16,0
+"Knuth (слайд 29)",31,17,0
+"Knuth (слайд 29)",31,18,0
+"Knuth (слайд 29)",31,19,0
+"Knuth (слайд 29)",31,20,0
+"Knuth (слайд 29)",31,21,0
+"Knuth (слайд 29)",31,22,0
+"Knuth (слайд 29)",31,23,0
+"Knuth (слайд 29)",31,24,0
+"Knuth (слайд 29)",31,25,0
+"Knuth (слайд 29)",31,26,0
+"Knuth (слайд 29)",31,27,0
+"Knuth (слайд 29)",31,28,0
+"Knuth (слайд 29)",31,29,0
+"Knuth (слайд 29)",31,30,0
+"Knuth (слайд 29)",31,31,1

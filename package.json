@@ -1,0 +1,23 @@
+{
+    "name": "kr3-hashing",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "demo": "node experiments/run.js demo",
+        "test": "node --test",
+        "experiment": "node --expose-gc experiments/run.js all",
+        "all": "node --expose-gc experiments/run.js all",
+        "optimize": "node experiments/run.js constants",
+        "compare": "node experiments/run.js comparison",
+        "avalanche": "node experiments/run.js avalanche",
+        "bench": "node --expose-gc experiments/run.js bench",
+        "report": "node experiments/report.js",
+        "visual": "node visual/server.js",
+        "start": "node visual/server.js",
+        "dev": "node visual/server.js"
+    }
+}

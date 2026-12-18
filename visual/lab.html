@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Исследование хэширования · Контрольная № 3</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/visual/style.css">
+    <link rel="stylesheet" href="/visual/lab.css">
+    <script type="module" src="/visual/lab.js"></script>
+</head>
+<body>
+<header><div class="wrap links">
+    <a href="/">Контрольная № 3</a><a href="#hashes">Хэш-функции</a>
+    <a href="#runs">Результаты опытов</a><a href="/results/report.html">Отчёт</a>
+</div></header>
+<main class="wrap">
+    <div class="intro"><h1>Расширенная демонстрация</h1></div>
+    <p id="lab-status" role="status" class="note"></p>
+    <section class="card section">
+        <h2>Хэш-таблица и разрешение коллизий</h2>
+        <form id="params" class="fields">
+            <label>Метод<select id="lab-method"></select></label>
+            <label>Ячеек m<input id="lab-m" type="number" min="1" max="2048" value="11" required></label>
+            <label>Ключей n<input id="lab-n" type="number" min="0" max="10000" value="7" required></label>
+            <label>Константа a<input id="lab-a" type="number" min="0" max="1" step="any" required></label>
+            <label>Распределение<select id="lab-dist"></select></label>
+            <label>Seed<input id="lab-seed" type="number" min="0" max="4294967295" value="42" required></label>
+            <div class="controls"><button type="submit" class="primary">Заполнить</button>
+                <button type="button" id="reset-a">Кнут</button></div>
+        </form>
+        <p id="table-stats" class="note"></p>
+        <div id="lab-diagram" class="diagram"></div>
+        <form id="operation" class="fields">
+            <label>Ключ<input id="op-key" type="number" min="0" max="4294967295" value="115" required></label>
+            <label>Значение<input id="op-value" value="115"></label>
+            <div class="controls">
+                <button type="submit" value="insert">Вставить</button>
+                <button type="submit" value="search">Найти</button>
+                <button type="submit" value="remove">Удалить</button>
+                <button id="empty" type="button">Очистить</button>
+            </div>
+        </form>
+        <div class="controls">
+            <button type="button" id="prev" aria-label="Предыдущая проба">←</button>
+            <button type="button" id="forward" aria-label="Следующая проба">→</button>
+            <input id="probe" type="range" min="0" max="0" value="0" aria-label="Номер пробы">
+            <output id="probe-text"></output>
+        </div>
+        <details><summary>Состояние и статистика</summary><pre id="table-state"></pre></details>
+    </section>
+    <section class="card section">
+        <h2>Автоподбор константы</h2>
+        <form id="search-a" class="fields">
+            <label>Метод подбора<select id="algorithm">
+                <option value="hybrid">Гибридный</option><option value="target">Целевой</option>
+                <option value="adaptive">Адаптивный</option><option value="local">Около Кнута</option>
+                <option value="random">Случайный</option>
+            </select></label>
+            <label>Бюджет<input id="limit" type="number" min="1" max="20000" value="1000" required></label>
+            <label>Шаг<input id="step" type="number" min="0" step="any" value="0.000001" required></label>
+            <div class="controls"><button type="submit" id="pick-a" class="primary">Подобрать a</button></div>
+        </form>
+        <p id="search-status" class="note" role="status"></p>
+        <div id="search-plot" class="plot"></div>
+    </section>
+    <section class="card section" id="hashes">
+        <h2>Лавинный эффект и формула качества</h2>
+        <div class="fields">
+            <label>Хэш-функция<select id="lab-hash"></select></label>
+            <label>Ключ uint32<input id="word" type="number" min="0" max="4294967295" value="123456789" required></label>
+            <label>Входной бит<input id="bit" type="number" min="0" max="31" value="0" required></label>
+            <label>Распределение<select id="compare-dist"></select></label>
+            <label>Индекс<select id="reduction"><option value="scale">Старшие биты / масштаб</option>
+                <option value="mod">Остаток</option></select></label>
+        </div>
+        <div id="binary"></div>
+        <p class="note">Q = (n + C) / (n + n(n − 1)/(2m)). Диапазон слайда 28 составляет 0,95–1,05.</p>
+        <div id="lab-quality" class="scroll"></div>
+        <h3>Матрицы SAC</h3>
+        <p class="note">Бит 0 — младший. Цвет показывает вероятность изменения выходного бита.</p>
+        <div id="heat" class="heats"></div>
+    </section>
+    <section class="card section" id="runs">
+        <h2>Результаты экспериментов и производительность</h2>
+        <label>Загрузить сохранённые результаты<input id="upload" type="file" accept=".json,application/json" multiple></label>
+        <div id="saved-plots" class="plots"></div>
+        <div class="links">
+            <a href="/results/report.html">Полный отчёт</a>
+            <a href="/results/tables/constants.csv">Константы CSV</a>
+            <a href="/results/tables/comparison.csv">Сравнение CSV</a>
+            <a href="/results/tables/sac.csv">Матрицы SAC CSV</a>
+            <a href="/results/tables/operations.csv">Статистика операций CSV</a>
+        </div>
+    </section>
+</main>
+</body>
+</html>

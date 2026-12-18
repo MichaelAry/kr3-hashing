@@ -1,0 +1,16 @@
+.fields { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin: 10px 0; }
+.fields label { flex: 0 1 124px; }
+.fields select { max-width: 260px; }
+.controls { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.controls input[type=range] { width: min(250px, 42vw); accent-color: #08725e; }
+.heats, .plots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 8px; }
+.plots { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.heats svg, .plots svg { width: 100%; height: auto; }
+#lab-status:empty { display: none; }
+#lab-status { color: #a22d36; }
+#binary { margin-block: 12px; }
+#binary code { display: inline-flex; gap: .35em; font-size: clamp(10px, 2vw, 15px); }
+#binary mark { background: #ffe0ad; }
+#table-state { max-height: 270px; overflow: auto; }
+details { margin-top: 10px; }
+output { font-family: monospace; }
